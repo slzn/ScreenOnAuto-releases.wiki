@@ -24,38 +24,17 @@
 
    裝置狀態應顯示 `device`（而非 `unauthorized`）。
 
-3. 執行指令授予權限。
-
-   > [!IMPORTANT]
-   > Package 名稱會依您的 ScreenOnAuto 下載來源而不同，請使用對應您版本的指令：
-
-   **GitHub 版本**（從 Releases 下載，透過 KingInstaller 安裝——package 為 `com.lzn.screenonauto`）：
-
-   ```
-   adb shell appops set com.lzn.screenonauto android:project_media allow
-   ```
-
-   **Google Play beta 版本**（透過內部測試／beta 測試方案加入——package 為 `idv.lzn.screenonauto`）：
+3. 執行指令授予權限：
 
    ```
    adb shell appops set idv.lzn.screenonauto android:project_media allow
    ```
 
-   > 不確定自己裝的是哪一個？執行 `adb shell pm list packages | grep screenonauto`——`com.lzn.screenonauto` 是 GitHub 版，`idv.lzn.screenonauto` 是 Play 版。
-
 4. 啟動 ScreenOnAuto 並開始鏡像——系統應不再顯示權限確認對話框。
 
 ## 撤銷權限
 
-若要恢復預設行為（每次啟動時顯示對話框），請使用對應您版本的 package 名稱：
-
-**GitHub 版本：**
-
-```
-adb shell appops set com.lzn.screenonauto android:project_media default
-```
-
-**Google Play beta 版本：**
+若要恢復預設行為（每次啟動時顯示對話框）：
 
 ```
 adb shell appops set idv.lzn.screenonauto android:project_media default

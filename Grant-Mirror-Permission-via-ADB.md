@@ -24,38 +24,17 @@ You can pre-grant the **Screen Capture (MediaProjection)** permission with ADB s
 
    Your device should appear as `device` (not `unauthorized`).
 
-3. Grant the permission.
-
-   > [!IMPORTANT]
-   > The package name differs depending on where you installed ScreenOnAuto from. Use the command that matches your version:
-
-   **GitHub version** (downloaded from Releases, installed via KingInstaller — package `com.lzn.screenonauto`):
-
-   ```
-   adb shell appops set com.lzn.screenonauto android:project_media allow
-   ```
-
-   **Google Play beta version** (joined via the internal/beta testing track — package `idv.lzn.screenonauto`):
+3. Grant the permission:
 
    ```
    adb shell appops set idv.lzn.screenonauto android:project_media allow
    ```
 
-   > Not sure which one you have? Run `adb shell pm list packages | grep screenonauto` — `com.lzn.screenonauto` is the GitHub build, `idv.lzn.screenonauto` is the Play build.
-
 4. Launch ScreenOnAuto and start mirroring — the permission dialog should no longer appear.
 
 ## Revoking the Permission
 
-To restore the default behavior (dialog shown each time), use the package name matching your version:
-
-**GitHub version:**
-
-```
-adb shell appops set com.lzn.screenonauto android:project_media default
-```
-
-**Google Play beta version:**
+To restore the default behavior (dialog shown each time):
 
 ```
 adb shell appops set idv.lzn.screenonauto android:project_media default

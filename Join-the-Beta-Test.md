@@ -16,6 +16,9 @@ ScreenOnAuto is distributed through two channels. **Which one you use depends on
 2. You'll receive a confirmation email with an **opt-in link**. Open it and tap **Become a tester**.
 3. Open the Play Store link from the same email and install **ScreenOnAuto** as usual.
 
+> [!IMPORTANT]
+> The confirmation email is sent from **screenonauto@gmail.com**. To make sure it reaches you, **add that address to your contacts before submitting the form**. If you don't see the email within a few minutes, check your **Spam** and **Promotions** folders and mark it **"Not spam"**.
+
 > [!NOTE]
 > After opting in it can take a few minutes before the app becomes available on the Play Store for your account.
 

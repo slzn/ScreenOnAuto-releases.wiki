@@ -1,0 +1,31 @@
+# Join the Beta Test
+
+ScreenOnAuto is distributed through two channels. **Which one you use depends on your Android version:**
+
+| Android version | How to install |
+|---|---|
+| **13 and below** | Sideload the APK with KingInstaller (see the [README](https://github.com/slzn/ScreenOnAuto-releases#installation)) — or join the Play beta below. |
+| **14 and above** | **Play Store beta only.** The sideload APK does not support Android 14+; join the tester list below to install from Google Play. |
+
+## How to Join
+
+1. Fill in the **Join** form using the **same Google account** that is signed into your phone's Play Store:
+
+   🟢 **Join the test:** https://docs.google.com/forms/d/1tc18YdGins12x4tgGYuQkr0yXiwLCbbNkhf8swmYlM8/viewform
+
+2. You'll receive a confirmation email with an **opt-in link**. Open it and tap **Become a tester**.
+3. Open the Play Store link from the same email and install **ScreenOnAuto** as usual.
+
+> [!NOTE]
+> After opting in it can take a few minutes before the app becomes available on the Play Store for your account.
+
+## Leaving the Test
+
+To free your slot for someone else:
+
+🔴 **Leave the test:** https://docs.google.com/forms/d/1GwlycvaZv2AfvPGCz5gVpiv7ZpwJJrrK-5QujHz2ySc/viewform
+
+## Notes
+
+- Tester slots are limited to **100** and rotate automatically. If the test is full when you sign up, you'll be queued and added as slots free up.
+- A Play-installed build and a sideloaded APK use **different signing certificates**, so they cannot update each other on the same device. To switch channels, uninstall the existing one first.

@@ -17,7 +17,7 @@ ScreenOnAuto is distributed through two channels. **Which one you use depends on
 3. Open the Play Store link from the same email and install **ScreenOnAuto** as usual.
 
 > [!IMPORTANT]
-> The confirmation email is sent from **screenonauto@gmail.com**. To make sure it reaches you, **add that address to your contacts before submitting the form**. If you don't see the email within a few minutes, check your **Spam** and **Promotions** folders and mark it **"Not spam"**.
+> Testers are added in batches, so the confirmation email (sent from **screenonauto@gmail.com**) may take **up to a day or two** to arrive. **Add that address to your contacts before submitting** so it isn't filtered, and if you don't see it, check your **Spam** and **Promotions** folders and mark it **"Not spam"**.
 
 > [!NOTE]
 > After opting in it can take a few minutes before the app becomes available on the Play Store for your account.

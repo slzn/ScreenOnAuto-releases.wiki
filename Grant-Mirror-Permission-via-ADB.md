@@ -4,7 +4,7 @@ By default, Android displays a permission dialog every time ScreenOnAuto starts 
 You can pre-grant the **Screen Capture (MediaProjection)** permission with ADB so the dialog never appears again.
 
 > [!NOTE]
-> Tested on Android 7.0–13. Android 14 and above are not supported by ScreenOnAuto.
+> Tested on Android 7.0–13.
 
 ## Prerequisites
 

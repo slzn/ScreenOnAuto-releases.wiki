@@ -4,7 +4,7 @@
 透過 ADB 預先授予**螢幕擷取（MediaProjection）**權限，可讓此對話框不再出現。
 
 > [!NOTE]
-> 已在 Android 7.0–13 上測試。ScreenOnAuto 不支援 Android 14 及以上版本。
+> 已在 Android 7.0–13 上測試。
 
 ## 前置需求
 

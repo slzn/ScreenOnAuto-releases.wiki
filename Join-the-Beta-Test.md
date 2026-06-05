@@ -15,6 +15,7 @@ ScreenOnAuto is distributed through two channels. **Which one you use depends on
 
 2. You'll receive a confirmation email with an **opt-in link**. Open it and tap **Become a tester**.
 3. Open the Play Store link from the same email and install **ScreenOnAuto** as usual.
+4. **After installing**, open **Android Auto → Customize Launcher** and confirm you see the **three** ScreenOnAuto entries (full-screen, Legacy, and Media Controller). See [Verify in Android Auto](https://github.com/slzn/ScreenOnAuto-releases#verify-in-android-auto) for the full list and what to do if any is missing.
 
 > [!IMPORTANT]
 > Testers are added in batches, so the confirmation email (sent from **screenonauto@gmail.com**) may take **up to a day or two** to arrive. **Add that address to your contacts before submitting** so it isn't filtered, and if you don't see it, check your **Spam** and **Promotions** folders and mark it **"Not spam"**.

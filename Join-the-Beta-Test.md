@@ -18,7 +18,7 @@ ScreenOnAuto is distributed through two channels. **Which one you use depends on
 4. **After installing**, open **Android Auto → Customize Launcher** and confirm you see the **three** ScreenOnAuto entries (full-screen, Legacy, and Media Controller). See [Verify in Android Auto](https://github.com/slzn/ScreenOnAuto-releases#verify-in-android-auto) for the full list and what to do if any is missing.
 
 > [!IMPORTANT]
-> Testers are added in batches, so the confirmation email (sent from **screenonauto@gmail.com**) may take **up to a day or two** to arrive. **Add that address to your contacts before submitting** so it isn't filtered, and if you don't see it, check your **Spam** and **Promotions** folders and mark it **"Not spam"**.
+> The tester list is synced to Google Play in an **automatic hourly batch**: after you submit the form, the **next hourly batch** adds you to the Play tester list and the confirmation email (sent from **screenonauto@gmail.com**) goes out right after that sync — so it usually arrives **within an hour** (occasionally longer due to email delivery delays, or if the test is full and you're queued). **Add that address to your contacts before submitting** so it isn't filtered, and if you don't see it, check your **Spam** and **Promotions** folders and mark it **"Not spam"**.
 
 > [!NOTE]
 > After opting in it can take a few minutes before the app becomes available on the Play Store for your account.

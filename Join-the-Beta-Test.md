@@ -7,6 +7,12 @@ ScreenOnAuto is distributed through two channels. **Which one you use depends on
 | **13 and below** | Sideload the APK with KingInstaller (see the [README](https://github.com/slzn/ScreenOnAuto-releases#installation)) — or join the Play beta below. |
 | **14 and above** | **Play Store beta only.** The sideload APK does not support Android 14+; join the tester list below to install from Google Play. |
 
+> [!NOTE]
+> This installs the **full, official ScreenOnAuto app**. Google's beta-tester
+> list is simply how it's delivered for installation (and what lets it work
+> correctly with Android Auto) — it is **not** a separate trial or unfinished
+> version.
+
 ## How to Join
 
 1. Fill in the **Join** form using the **same Google account** that is signed into your phone's Play Store:

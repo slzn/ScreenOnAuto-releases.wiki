@@ -7,6 +7,11 @@ ScreenOnAuto 透過兩種管道發佈,**該用哪一種取決於你的 Android �
 | **13 以下(含)** | 用 KingInstaller sideload 安裝 APK(見 [README](https://github.com/slzn/ScreenOnAuto-releases/blob/main/README.zh-TW.md#安裝步驟))——或改用下方的 Play 測試。 |
 | **14 以上(含)** | **僅限 Play 商店測試版。** sideload 的 APK 不支援 Android 14+;請從下方加入測試者名單,改由 Google Play 安裝。 |
 
+> [!NOTE]
+> 這是安裝**完整的正式版 ScreenOnAuto**。Google 的 beta 測試者名單只是它的
+> **安裝／發佈方式**(也是讓它能在 Android Auto 正常運作的關鍵),**並不是**
+> 另一個試用或未完成的版本。
+
 ## 如何加入
 
 1. 用你**手機 Play 商店登入的同一個 Google 帳號**填寫**加入**表單:

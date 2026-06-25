@@ -43,7 +43,7 @@ instead (see the [README](https://github.com/slzn/ScreenOnAuto-releases#installa
 
 ## Waitlist & Slot Rotation
 
-- Slots are limited (currently **100**) and rotate automatically. If the list is full when
+- Slots are **limited** and rotate automatically. If the list is full when
   you sign up, you'll be **queued** and added automatically as slots free up — we'll email
   you when it's your turn.
 - Once you're in, please install **within about a day**. When the list is full and others

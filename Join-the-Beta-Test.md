@@ -1,11 +1,8 @@
 # Join the Beta Test
 
-ScreenOnAuto is distributed through two channels. **Which one you use depends on your Android version:**
-
-| Android version | How to install |
-|---|---|
-| **13 and below** | Sideload the APK with KingInstaller (see the [README](https://github.com/slzn/ScreenOnAuto-releases#installation)) — or join the Play beta below. |
-| **14 and above** | **Play Store beta only.** The sideload APK does not support Android 14+; join the tester list below to install from Google Play. |
+Install ScreenOnAuto through the Google Play beta-tester list. This is **required on
+Android 14 and above**; on **Android 13 and below** you can use this or sideload the APK
+instead (see the [README](https://github.com/slzn/ScreenOnAuto-releases#installation)).
 
 > [!NOTE]
 > This installs the **full, official ScreenOnAuto app**. Google's beta-tester
@@ -13,9 +10,16 @@ ScreenOnAuto is distributed through two channels. **Which one you use depends on
 > correctly with Android Auto) — it is **not** a separate trial or unfinished
 > version.
 
+## Before You Start
+
+- Use the **same Google account** that is signed in to your phone's Play Store — the app
+  won't be visible to any other account.
+- Add **screenonauto@gmail.com** to your contacts **before** signing up, so the
+  confirmation email isn't filtered out.
+
 ## How to Join
 
-1. Fill in the **Join** form using the **same Google account** that is signed into your phone's Play Store:
+1. Fill in the **Join** form:
 
    🟢 **Join the test:** https://docs.google.com/forms/d/1tc18YdGins12x4tgGYuQkr0yXiwLCbbNkhf8swmYlM8/viewform
 
@@ -23,11 +27,28 @@ ScreenOnAuto is distributed through two channels. **Which one you use depends on
 3. Open the Play Store link from the same email and install **ScreenOnAuto** as usual.
 4. **After installing**, open **Android Auto → Customize Launcher** and confirm you see the **three** ScreenOnAuto entries (full-screen, Legacy, and Media Controller). See [Verify in Android Auto](https://github.com/slzn/ScreenOnAuto-releases#verify-in-android-auto) for the full list and what to do if any is missing.
 
+## When Your Invite Arrives
+
 > [!IMPORTANT]
-> The tester list is synced to Google Play in an **automatic hourly batch**: after you submit the form, the **next hourly batch** adds you to the Play tester list and the confirmation email (sent from **screenonauto@gmail.com**) goes out right after that sync — so it usually arrives **within an hour** (occasionally longer due to email delivery delays, or if the test is full and you're queued). **Add that address to your contacts before submitting** so it isn't filtered, and if you don't see it, check your **Spam** and **Promotions** folders and mark it **"Not spam"**.
+> The tester list is synced to Google Play in an **automatic hourly batch**: after you
+> submit the form, the **next hourly batch** adds you to the list and the confirmation
+> email (from **screenonauto@gmail.com**) goes out right after — so it usually arrives
+> **within an hour** (occasionally longer due to email delays, or if the list is full and
+> you're queued). If you don't see it, check your **Spam** and **Promotions** folders and
+> mark it **"Not spam"**.
 
 > [!NOTE]
-> After opting in it can take a few minutes before the app becomes available on the Play Store for your account.
+> After you opt in, it can take a few minutes before the app becomes available on the
+> Play Store for your account.
+
+## Waitlist & Slot Rotation
+
+- Slots are limited (currently **100**) and rotate automatically. If the list is full when
+  you sign up, you'll be **queued** and added automatically as slots free up — we'll email
+  you when it's your turn.
+- Once you're in, please install **within about a day**. When the list is full and others
+  are waiting, slots held for more than a day may be rotated to the next person in line, so
+  installing promptly helps you keep yours.
 
 ## Leaving the Test
 
@@ -37,5 +58,6 @@ To free your slot for someone else:
 
 ## Notes
 
-- Tester slots are limited to **100** and rotate automatically. If the test is full when you sign up, you'll be queued and added as slots free up.
-- A Play-installed build and a sideloaded APK use **different signing certificates**, so they cannot update each other on the same device. To switch channels, uninstall the existing one first.
+- A Play-installed build and a sideloaded APK use **different signing certificates**, so
+  they cannot update each other on the same device. To switch channels, uninstall the
+  existing one first.

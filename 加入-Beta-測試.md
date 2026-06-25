@@ -1,20 +1,20 @@
 # 加入 Beta 測試
 
-ScreenOnAuto 透過兩種管道發佈,**該用哪一種取決於你的 Android 版本:**
-
-| Android 版本 | 安裝方式 |
-|---|---|
-| **13 以下(含)** | 用 KingInstaller sideload 安裝 APK(見 [README](https://github.com/slzn/ScreenOnAuto-releases/blob/main/README.zh-TW.md#安裝步驟))——或改用下方的 Play 測試。 |
-| **14 以上(含)** | **僅限 Play 商店測試版。** sideload 的 APK 不支援 Android 14+;請從下方加入測試者名單,改由 Google Play 安裝。 |
+透過 Google Play 的 beta 測試者名單安裝 ScreenOnAuto。**Android 14 以上(含)必須**用此方式;**Android 13 以下(含)**可改用此方式或 sideload 安裝 APK(見 [README](https://github.com/slzn/ScreenOnAuto-releases/blob/main/README.zh-TW.md#安裝步驟))。
 
 > [!NOTE]
 > 這是安裝**完整的正式版 ScreenOnAuto**。Google 的 beta 測試者名單只是它的
 > **安裝／發佈方式**(也是讓它能在 Android Auto 正常運作的關鍵),**並不是**
 > 另一個試用或未完成的版本。
 
+## 開始之前
+
+- 請使用**手機 Play 商店登入的同一個 Google 帳號**——用其他帳號將看不到此 App。
+- **報名前**先把 **screenonauto@gmail.com** 加入通訊錄,以免確認信被過濾。
+
 ## 如何加入
 
-1. 用你**手機 Play 商店登入的同一個 Google 帳號**填寫**加入**表單:
+1. 填寫**加入**表單:
 
    🟢 **加入測試:** https://docs.google.com/forms/d/1fBWi5Qv8DocyJ9YhWX8-7mLQ60okDRw4kNrpyycxajE/viewform
 
@@ -22,11 +22,18 @@ ScreenOnAuto 透過兩種管道發佈,**該用哪一種取決於你的 Android �
 3. 從同一封信裡的 Play 商店連結進入,照一般方式安裝 **ScreenOnAuto**。
 4. **安裝完成後**,到手機的 **Android Auto → 自訂啟動器**,確認看得到**三個** ScreenOnAuto 項目(全螢幕、Legacy、媒體控制器)。完整清單與缺項處理請見 [在 Android Auto 中驗證](https://github.com/slzn/ScreenOnAuto-releases/blob/main/README.zh-TW.md#在-android-auto-中驗證)。
 
+## 邀請信何時會到
+
 > [!IMPORTANT]
-> 測試者名單**每小時自動批次**同步到 Google Play:送出表單後,系統會在**下一個整點批次**把你加進 Play 測試名單,並在同步完成後隨即寄出確認信(由 **screenonauto@gmail.com** 寄出),因此**通常一小時內**就會收到(偶爾因郵件投遞延遲、或名額已滿須候補而久一點)。**請在送出表單前先把這個地址加入通訊錄**以免被過濾;若沒看到,請檢查**垃圾郵件**與**促銷內容**資料夾,並標記為**「不是垃圾郵件」**。
+> 測試者名單**每小時自動批次**同步到 Google Play:送出表單後,系統會在**下一個整點批次**把你加進名單,並隨即寄出確認信(由 **screenonauto@gmail.com** 寄出),因此**通常一小時內**就會收到(偶爾因郵件延遲、或名額已滿須候補而久一點)。若沒看到,請檢查**垃圾郵件**與**促銷內容**資料夾,並標記為**「不是垃圾郵件」**。
 
 > [!NOTE]
 > 接受測試後,可能要等幾分鐘 App 才會在你帳號的 Play 商店上架。
+
+## 候補與名額輪替
+
+- 名額有限(目前 **100** 位)且會自動輪替。若報名時名額已滿,你會進入**候補佇列**,待有空位時自動加入——輪到你時我們會寄信通知。
+- 輪到你之後,請在**約一天內**安裝。當名額已滿且有人在候補時,保留超過一天的名額有可能被轉給下一位等候者,所以儘快安裝有助於保住你的名額。
 
 ## 退出測試
 
@@ -36,5 +43,4 @@ ScreenOnAuto 透過兩種管道發佈,**該用哪一種取決於你的 Android �
 
 ## 注意事項
 
-- 測試名額上限 **100** 位且會自動輪替。若報名時名額已滿,你會進入候補佇列,待有空位時自動加入。
 - Play 安裝版與 sideload 的 APK 使用**不同的簽署憑證**,因此無法在同一台裝置上互相更新。要切換管道請先解除安裝現有的那個。

@@ -46,9 +46,10 @@ instead (see the [README](https://github.com/slzn/ScreenOnAuto-releases#installa
 - Slots are **limited** and rotate automatically. If the list is full when
   you sign up, you'll be **queued** and added automatically as slots free up — we'll email
   you when it's your turn.
-- Once you're in, please install **within about a day**. When the list is full and others
-  are waiting, slots held for more than a day may be rotated to the next person in line, so
-  installing promptly helps you keep yours.
+- A slot isn't permanent. When the list is full and others are waiting, the slots that have
+  been held longest (more than about a day) are rotated to the next people in line — this
+  goes by how long you've held the slot, not by whether you've installed. So install soon
+  after you're added to make the most of your slot while it's active.
 
 ## Leaving the Test
 

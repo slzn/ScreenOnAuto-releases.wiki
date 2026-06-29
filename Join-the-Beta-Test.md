@@ -14,7 +14,7 @@ instead (see the [README](https://github.com/slzn/ScreenOnAuto-releases#installa
 
 - Use the **same Google account** that is signed in to your phone's Play Store — the app
   won't be visible to any other account.
-- Add **screenonauto@gmail.com** to your contacts **before** signing up, so the
+- Add **screenonauto@lzn.idv.tw** to your contacts **before** signing up, so the
   confirmation email isn't filtered out.
 
 ## How to Join
@@ -32,7 +32,7 @@ instead (see the [README](https://github.com/slzn/ScreenOnAuto-releases#installa
 > [!IMPORTANT]
 > The tester list is synced to Google Play in an **automatic hourly batch**: after you
 > submit the form, the **next hourly batch** adds you to the list and the confirmation
-> email (from **screenonauto@gmail.com**) goes out right after — so it usually arrives
+> email (from **screenonauto@lzn.idv.tw**) goes out right after — so it usually arrives
 > **within an hour** (occasionally longer due to email delays, or if the list is full and
 > you're queued). If you don't see it, check your **Spam** and **Promotions** folders and
 > mark it **"Not spam"**.

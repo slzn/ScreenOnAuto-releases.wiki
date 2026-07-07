@@ -30,7 +30,9 @@ other entry shows it right away without asking for permission again.
 ### With Auto Start Mirror ON (recommended)
 
 1. In the app on the phone, turn on **Auto Start Mirror** (one-time setup).
-2. Connect the phone to the car and tap a ScreenOnAuto entry in the Android Auto
+2. Connect the phone to the car and tap a ScreenOnAuto entry
+   (<img src="images/icon_launcher.png" width="24" align="center"> or
+   <img src="images/icon_legacy.png" width="24" align="center">) in the Android Auto
    launcher.
 3. The phone brings up the screen-capture permission dialog automatically — pick up the
    phone and tap **Start now**:

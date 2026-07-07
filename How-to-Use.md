@@ -31,6 +31,12 @@ Try both and use whichever works better on your head unit. Both show the same mi
 and you can switch between them at any time — once mirroring is running, opening the
 other entry shows it right away without asking for permission again.
 
+> [!TIP]
+> If you've opened **ScreenOnAuto** (the full-screen entry) before and now want to use
+> **ScreenOnAuto (Legacy)**, open your map app (e.g. Google Maps) on the car screen
+> first, then start the Legacy mirror. This sets the map app back as the car screen's
+> default map, so map-related functions aren't taken over by the full-screen mirror.
+
 ## Start mirroring
 
 ### With Auto Start Mirror ON (recommended)

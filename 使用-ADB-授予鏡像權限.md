@@ -3,9 +3,6 @@
 預設情況下，每次 ScreenOnAuto 開始螢幕鏡像時，Android 都會顯示權限確認對話框。
 透過 ADB 預先授予**螢幕擷取（MediaProjection）**權限，可讓此對話框不再出現。
 
-> [!NOTE]
-> 已在 Android 7.0–13 上測試。
-
 ## 前置需求
 
 - 在電腦上安裝 [ADB（Android Debug Bridge）](https://developer.android.com/tools/releases/platform-tools)

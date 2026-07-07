@@ -3,9 +3,6 @@
 By default, Android displays a permission dialog every time ScreenOnAuto starts screen mirroring.
 You can pre-grant the **Screen Capture (MediaProjection)** permission with ADB so the dialog never appears again.
 
-> [!NOTE]
-> Tested on Android 7.0–13.
-
 ## Prerequisites
 
 - [ADB (Android Debug Bridge)](https://developer.android.com/tools/releases/platform-tools) installed on your computer

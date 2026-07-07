@@ -19,6 +19,12 @@ screen — they differ in *how* the mirror is shown on the car screen:
 |---|---|---|
 | Display | Full-screen — takes over the map area | On a **large enough car screen** it can sit **side-by-side with the map** in split view; on a smaller screen the map simply goes to the background and only the mirror is shown (it does **not** replace the map) |
 
+**ScreenOnAuto** — full-screen, taking over the map area:
+
+![ScreenOnAuto full-screen mirror](images/how-to-use/nav-fullscreen.png)
+
+**ScreenOnAuto (Legacy)** — side-by-side with the map:
+
 ![ScreenOnAuto (Legacy) side-by-side with the map](images/how-to-use/legacy-split.png)
 
 Try both and use whichever works better on your head unit. Both show the same mirror,

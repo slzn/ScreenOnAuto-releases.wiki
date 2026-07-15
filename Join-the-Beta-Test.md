@@ -30,35 +30,20 @@ instead (see the [README](https://github.com/slzn/ScreenOnAuto-releases#installa
 3. Open the Play Store link from the same email and install **ScreenOnAuto** as usual.
 4. **After installing**, open **Android Auto → Customize Launcher** and confirm you see the **three** ScreenOnAuto entries (full-screen, Legacy, and Media Controller). See [Verify in Android Auto](https://github.com/slzn/ScreenOnAuto-releases#verify-in-android-auto) for the full list and what to do if any is missing.
 
-## When Your Invite Arrives
+## After You Sign Up
 
 > [!IMPORTANT]
-> The tester list is synced to Google Play in an **automatic hourly batch that runs at
-> the top of the hour**: after you submit the form, the next batch adds you to the list
-> and the confirmation email (from **screenonauto@lzn.idv.tw**) goes out right after —
-> so it normally arrives **within an hour, shortly after the top of the hour**
-> (occasionally longer due to email delays).
->
-> **If the list is full**, you'll instead get a **waitlist email right away** confirming
-> you're queued; the confirmation email with the opt-in link comes later, once a slot
-> frees up and you're added to the list (see [Waitlist & Slot
-> Rotation](#waitlist--slot-rotation)).
->
-> If you don't see either email, check your **Spam** and **Promotions** folders and mark
-> it **"Not spam"**.
->
-> After you opt in, it can take a few minutes before the app becomes available on the
-> Play Store for your account.
-
-## Waitlist & Slot Rotation
-
-- Slots are **limited** and rotate automatically. If the list is full when
-  you sign up, you'll be **queued** and added automatically as slots free up — we'll email
-  you when it's your turn.
-- A slot isn't permanent. When the list is full and others are waiting, the slots that have
-  been held longest (more than about a day) are rotated to the next people in line — this
-  goes by how long you've held the slot, not by whether you've installed. So install soon
-  after you're added to make the most of your slot while it's active.
+> - **If a slot is free:** the tester list syncs to Google Play in an **hourly batch at
+>   the top of the hour**, and the confirmation email with your **opt-in link** (from
+>   **screenonauto@lzn.idv.tw**) goes out right after — it normally arrives **within an
+>   hour**.
+> - **If the list is full:** you'll get a **waitlist email right away**; when a slot
+>   frees up you're added automatically and the confirmation email follows.
+> - **Slots are limited and rotate:** when others are waiting, the slots held longest
+>   (more than about a day — counted from when you got the slot, not whether you've
+>   installed) rotate to the next in line. So **install soon** after you're added.
+> - **No email?** Check **Spam** and **Promotions** and mark it **"Not spam"**. After you
+>   opt in, the app can take a few minutes to appear on the Play Store for your account.
 
 ## Leaving the Test
 

@@ -23,10 +23,10 @@ fazer sideload do APK (veja o [README](https://github.com/slzn/ScreenOnAuto-rele
 
 ## Como participar
 
-1. Abra o formulário de **inscrição** (em inglês), faça login se solicitado, marque a
+1. Abra o formulário de **inscrição**, faça login se solicitado, marque a
    caixa que registra seu e-mail e envie:
 
-   🟢 **Entrar no teste:** https://docs.google.com/forms/d/1tc18YdGins12x4tgGYuQkr0yXiwLCbbNkhf8swmYlM8/viewform
+   🟢 **Entrar no teste:** https://docs.google.com/forms/d/13J4nqagD6GxuA-8JMby5v306j9KSR_GxVOGb0S1D3P0/viewform
 
 2. Você receberá um e-mail de confirmação com um **link de participação (opt-in)**. Abra-o e toque em **Become a tester**.
 3. Abra o link da Play Store no mesmo e-mail e instale o **ScreenOnAuto** normalmente.
@@ -56,7 +56,7 @@ fazer sideload do APK (veja o [README](https://github.com/slzn/ScreenOnAuto-rele
 Para liberar sua vaga para outra pessoa, abra o formulário de **saída** **logado com a
 conta que deseja remover** e envie:
 
-🔴 **Sair do teste:** https://docs.google.com/forms/d/1GwlycvaZv2AfvPGCz5gVpiv7ZpwJJrrK-5QujHz2ySc/viewform
+🔴 **Sair do teste:** https://docs.google.com/forms/d/1gp0I-cF4VAD6-fHEPxppRbMuzivOItU9nub1mx7Rx8k/viewform
 
 ## Observações
 

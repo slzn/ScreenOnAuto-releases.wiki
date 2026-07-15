@@ -33,12 +33,19 @@ instead (see the [README](https://github.com/slzn/ScreenOnAuto-releases#installa
 ## When Your Invite Arrives
 
 > [!IMPORTANT]
-> The tester list is synced to Google Play in an **automatic hourly batch**: after you
-> submit the form, the **next hourly batch** adds you to the list and the confirmation
-> email (from **screenonauto@lzn.idv.tw**) goes out right after — so it usually arrives
-> **within an hour** (occasionally longer due to email delays, or if the list is full and
-> you're queued). If you don't see it, check your **Spam** and **Promotions** folders and
-> mark it **"Not spam"**.
+> The tester list is synced to Google Play in an **automatic hourly batch that runs at
+> the top of the hour**: after you submit the form, the next batch adds you to the list
+> and the confirmation email (from **screenonauto@lzn.idv.tw**) goes out right after —
+> so it normally arrives **within an hour, shortly after the top of the hour**
+> (occasionally longer due to email delays).
+>
+> **If the list is full**, you'll instead get a **waitlist email right away** confirming
+> you're queued; the confirmation email with the opt-in link comes later, once a slot
+> frees up and you're added to the list (see [Waitlist & Slot
+> Rotation](#waitlist--slot-rotation)).
+>
+> If you don't see either email, check your **Spam** and **Promotions** folders and mark
+> it **"Not spam"**.
 
 > [!NOTE]
 > After you opt in, it can take a few minutes before the app becomes available on the

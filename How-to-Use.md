@@ -88,10 +88,17 @@ Any of these works:
 
 ## Troubleshooting
 
-- **Black bars around the image** — the phone and car screens have different aspect
-  ratios; turning on **Force Landscape** (in the app's settings) usually fills the
-  screen much better.
 - **Entry opens but stays blank** — mirroring hasn't started yet; check the phone for
   the permission dialog, or start it via the **Mirror** switch.
+- **Black bars around the image** — the phone and car screens have different aspect
+  ratios; the **Force Landscape** button on the mirror screen (or **Auto-start Force
+  Landscape** in the app's settings) usually fills the screen much better. If thin gaps
+  or cut-off edges remain, fine-tune them with **Settings → Advanced → Adjust mirror
+  width / Adjust mirror height** (positive pixels pull in a cut-off edge, negative
+  pixels push out to fill a black bar).
+- **Image looks stretched or distorted after the layout changes** (e.g. the visible
+  area grows or shrinks in split view) — turn on **Settings → Advanced → Fixed mirror
+  size**. The mirror then keeps its size instead of distorting (part of it may be
+  hidden). Applies to the full-screen **ScreenOnAuto** entry.
 - The **Android Auto navigation bar** on the car screen is drawn by Android Auto itself
   and cannot be hidden by the app.

@@ -31,7 +31,7 @@ fazer sideload do APK (veja o [README](https://github.com/slzn/ScreenOnAuto-rele
 2. Você receberá um e-mail de confirmação com um **link de participação (opt-in)**. Abra-o e toque em **Become a tester**.
 3. Abra o link da Play Store no mesmo e-mail e instale o **ScreenOnAuto** normalmente.
 4. **Depois de instalar**, abra **Android Auto → Personalizar tela de início** e confirme que as **três** entradas do ScreenOnAuto aparecem (tela cheia, Legacy e Media Controller). Veja [Verificar no Android Auto](https://github.com/slzn/ScreenOnAuto-releases/blob/main/README.pt-BR.md#verificar-no-android-auto) para a lista completa e o que fazer se alguma faltar.
-5. Tudo pronto — veja **[How to Use](How-to-Use)** (em inglês) para iniciar o espelhamento no carro.
+5. Tudo pronto — veja **[Como Usar](Como-Usar)** para iniciar o espelhamento no carro.
 
 ## Depois de se inscrever
 

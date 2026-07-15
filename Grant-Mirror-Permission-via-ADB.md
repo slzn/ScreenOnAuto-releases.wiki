@@ -1,5 +1,7 @@
 # Grant Mirror Permission via ADB
 
+*Other languages: [繁體中文](使用-ADB-授予鏡像權限) | [Português (Brasil)](Conceder-Permissão-de-Espelhamento-via-ADB) | [Español](Conceder-Permiso-de-Duplicación-por-ADB) | [Deutsch](Spiegelungsberechtigung-per-ADB-erteilen)*
+
 By default, Android displays a permission dialog every time ScreenOnAuto starts screen mirroring.
 You can pre-grant the **Screen Capture (MediaProjection)** permission with ADB so the dialog never appears again.
 

@@ -32,7 +32,7 @@ método o instalar el APK por sideload (consulta el
 2. Recibirás un correo de confirmación con un **enlace de participación (opt-in)**. Ábrelo y pulsa **Become a tester**.
 3. Abre el enlace de Play Store del mismo correo e instala **ScreenOnAuto** normalmente.
 4. **Tras instalar**, abre **Android Auto → Personalizar menú de aplicaciones** y confirma que aparecen las **tres** entradas de ScreenOnAuto (pantalla completa, Legacy y Media Controller). Consulta [Verificar en Android Auto](https://github.com/slzn/ScreenOnAuto-releases/blob/main/README.es.md#verificar-en-android-auto) para la lista completa y qué hacer si falta alguna.
-5. Todo listo — consulta **[How to Use](How-to-Use)** (en inglés) para iniciar la duplicación en el coche.
+5. Todo listo — consulta **[Cómo Usar](Cómo-Usar)** para iniciar la duplicación en el coche.
 
 ## Después de inscribirte
 

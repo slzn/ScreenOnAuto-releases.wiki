@@ -1,0 +1,65 @@
+# Participar do Teste Beta
+
+*Outros idiomas: [English](Join-the-Beta-Test) | [繁體中文](加入-Beta-測試) | [Español](Unirse-a-la-Beta) | [Deutsch](Beta-Test-beitreten)*
+
+Instale o ScreenOnAuto pela lista de testadores beta do Google Play. Isso é **obrigatório
+no Android 14 ou superior**; no **Android 13 ou inferior** você pode usar este método ou
+fazer sideload do APK (veja o [README](https://github.com/slzn/ScreenOnAuto-releases/blob/main/README.pt-BR.md#instalação)).
+
+> [!NOTE]
+> Isso instala o **app ScreenOnAuto completo e oficial**. A lista de testadores beta
+> do Google é apenas a forma de distribuição para instalação (e o que permite que o
+> app funcione corretamente com o Android Auto) — **não** é uma versão de avaliação
+> ou inacabada.
+
+## Antes de começar
+
+- O formulário pede para você **fazer login no Google** e registra sua conta
+  automaticamente — não há nada para digitar. Portanto, faça login com a **mesma
+  conta Google** usada na Play Store do seu celular; o app não ficará visível para
+  nenhuma outra conta.
+- Adicione **screenonauto@lzn.idv.tw** aos seus contatos **antes** de se inscrever,
+  para que o e-mail de confirmação não seja filtrado.
+
+## Como participar
+
+1. Abra o formulário de **inscrição** (em inglês), faça login se solicitado, marque a
+   caixa que registra seu e-mail e envie:
+
+   🟢 **Entrar no teste:** https://docs.google.com/forms/d/1tc18YdGins12x4tgGYuQkr0yXiwLCbbNkhf8swmYlM8/viewform
+
+2. Você receberá um e-mail de confirmação com um **link de participação (opt-in)**. Abra-o e toque em **Become a tester**.
+3. Abra o link da Play Store no mesmo e-mail e instale o **ScreenOnAuto** normalmente.
+4. **Depois de instalar**, abra **Android Auto → Personalizar tela de início** e confirme que as **três** entradas do ScreenOnAuto aparecem (tela cheia, Legacy e Media Controller). Veja [Verificar no Android Auto](https://github.com/slzn/ScreenOnAuto-releases/blob/main/README.pt-BR.md#verificar-no-android-auto) para a lista completa e o que fazer se alguma faltar.
+5. Tudo pronto — veja **[How to Use](How-to-Use)** (em inglês) para iniciar o espelhamento no carro.
+
+## Depois de se inscrever
+
+> [!IMPORTANT]
+> - **Se houver vaga:** a lista de testadores é sincronizada com o Google Play em um
+>   **lote automático a cada hora cheia**, e o e-mail de confirmação com seu **link de
+>   participação** (de **screenonauto@lzn.idv.tw**) é enviado logo em seguida —
+>   normalmente chega **em até uma hora**.
+> - **Se a lista estiver cheia:** você recebe **imediatamente um e-mail de lista de
+>   espera**; quando uma vaga abrir, você é adicionado automaticamente e o e-mail de
+>   confirmação chega em seguida.
+> - **As vagas são limitadas e rotativas:** quando há fila, as vagas ocupadas há mais
+>   tempo (mais de cerca de um dia — contado desde quando você recebeu a vaga, não
+>   desde a instalação) passam para os próximos da fila. Então **instale logo** depois
+>   de ser adicionado.
+> - **Nenhum e-mail?** Verifique **Spam** e **Promoções** e marque como **"Não é spam"**.
+>   Depois do opt-in, o app pode levar alguns minutos para aparecer na Play Store da
+>   sua conta.
+
+## Sair do teste
+
+Para liberar sua vaga para outra pessoa, abra o formulário de **saída** **logado com a
+conta que deseja remover** e envie:
+
+🔴 **Sair do teste:** https://docs.google.com/forms/d/1GwlycvaZv2AfvPGCz5gVpiv7ZpwJJrrK-5QujHz2ySc/viewform
+
+## Observações
+
+- Uma versão instalada pelo Play e um APK em sideload usam **certificados de assinatura
+  diferentes**, então uma não atualiza a outra no mesmo aparelho. Para trocar de canal,
+  desinstale a existente primeiro.

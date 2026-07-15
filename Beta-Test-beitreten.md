@@ -1,0 +1,67 @@
+# Beta-Test beitreten
+
+*Andere Sprachen: [English](Join-the-Beta-Test) | [繁體中文](加入-Beta-測試) | [Português (Brasil)](Participar-do-Teste-Beta) | [Español](Unirse-a-la-Beta)*
+
+Installiere ScreenOnAuto über die Beta-Tester-Liste von Google Play. Auf **Android 14
+und höher ist das erforderlich**; auf **Android 13 und niedriger** kannst du diesen Weg
+nutzen oder das APK per Sideload installieren (siehe
+[README](https://github.com/slzn/ScreenOnAuto-releases/blob/main/README.de.md#installation)).
+
+> [!NOTE]
+> Installiert wird die **vollständige, offizielle ScreenOnAuto-App**. Googles
+> Beta-Tester-Liste ist lediglich der Verteilungsweg für die Installation (und das,
+> was die App korrekt mit Android Auto funktionieren lässt) — es ist **keine**
+> separate Test- oder unfertige Version.
+
+## Bevor du beginnst
+
+- Das Formular fordert dich auf, dich **bei Google anzumelden**, und erfasst dein
+  angemeldetes Konto automatisch — es gibt nichts einzutippen. Melde dich daher mit
+  **demselben Google-Konto** an, das im Play Store deines Telefons angemeldet ist;
+  für andere Konten ist die App nicht sichtbar.
+- Füge **screenonauto@lzn.idv.tw** **vor** der Anmeldung deinen Kontakten hinzu,
+  damit die Bestätigungs-E-Mail nicht aussortiert wird.
+
+## So trittst du bei
+
+1. Öffne das **Anmeldeformular** (auf Englisch), melde dich falls nötig an, setze das
+   Häkchen zur Erfassung deiner E-Mail-Adresse und sende ab:
+
+   🟢 **Am Test teilnehmen:** https://docs.google.com/forms/d/1tc18YdGins12x4tgGYuQkr0yXiwLCbbNkhf8swmYlM8/viewform
+
+2. Du erhältst eine Bestätigungs-E-Mail mit einem **Teilnahme-Link (Opt-in)**. Öffne ihn und tippe auf **Become a tester**.
+3. Öffne den Play-Store-Link aus derselben E-Mail und installiere **ScreenOnAuto** wie gewohnt.
+4. **Nach der Installation** öffne **Android Auto → Launcher anpassen** und prüfe, ob die **drei** ScreenOnAuto-Einträge erscheinen (Vollbild, Legacy und Media Controller). Siehe [In Android Auto überprüfen](https://github.com/slzn/ScreenOnAuto-releases/blob/main/README.de.md#in-android-auto-überprüfen) für die vollständige Liste und was zu tun ist, wenn einer fehlt.
+5. Fertig — siehe **[How to Use](How-to-Use)** (auf Englisch) zum Starten der Spiegelung im Auto.
+
+## Nach der Anmeldung
+
+> [!IMPORTANT]
+> - **Wenn ein Platz frei ist:** Die Tester-Liste wird **stündlich zur vollen Stunde**
+>   automatisch mit Google Play synchronisiert, und die Bestätigungs-E-Mail mit deinem
+>   **Teilnahme-Link** (von **screenonauto@lzn.idv.tw**) geht direkt danach raus — sie
+>   kommt normalerweise **innerhalb einer Stunde** an.
+> - **Wenn die Liste voll ist:** Du bekommst **sofort eine Warteliste-E-Mail**; sobald
+>   ein Platz frei wird, wirst du automatisch hinzugefügt und die Bestätigungs-E-Mail
+>   folgt.
+> - **Plätze sind begrenzt und rotieren:** Wenn andere warten, gehen die am längsten
+>   gehaltenen Plätze (mehr als etwa ein Tag — gezählt ab Platzvergabe, unabhängig von
+>   der Installation) an die Nächsten in der Reihe. **Installiere also bald**, nachdem
+>   du hinzugefügt wurdest.
+> - **Keine E-Mail?** Prüfe **Spam** und **Werbung** und markiere sie als **"Kein
+>   Spam"**. Nach dem Opt-in kann es ein paar Minuten dauern, bis die App im Play Store
+>   deines Kontos erscheint.
+
+## Test verlassen
+
+Um deinen Platz für jemand anderen freizugeben, öffne das **Austrittsformular**,
+**angemeldet mit dem Konto, das entfernt werden soll**, und sende ab:
+
+🔴 **Test verlassen:** https://docs.google.com/forms/d/1GwlycvaZv2AfvPGCz5gVpiv7ZpwJJrrK-5QujHz2ySc/viewform
+
+## Hinweise
+
+- Eine über Play installierte Version und ein per Sideload installiertes APK verwenden
+  **unterschiedliche Signaturzertifikate** und können sich daher auf demselben Gerät
+  nicht gegenseitig aktualisieren. Zum Kanalwechsel zuerst die vorhandene Version
+  deinstallieren.

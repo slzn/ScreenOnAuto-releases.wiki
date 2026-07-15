@@ -12,14 +12,17 @@ instead (see the [README](https://github.com/slzn/ScreenOnAuto-releases#installa
 
 ## Before You Start
 
-- Use the **same Google account** that is signed in to your phone's Play Store — the app
-  won't be visible to any other account.
+- The form asks you to **sign in to Google** and records your signed-in account
+  automatically — there's nothing to type. So make sure you sign in with the **same
+  Google account** that is signed in to your phone's Play Store; the app won't be
+  visible to any other account.
 - Add **screenonauto@lzn.idv.tw** to your contacts **before** signing up, so the
   confirmation email isn't filtered out.
 
 ## How to Join
 
-1. Fill in the **Join** form:
+1. Open the **Join** form, sign in if asked, tick the checkbox that records your email,
+   and submit:
 
    🟢 **Join the test:** https://docs.google.com/forms/d/1tc18YdGins12x4tgGYuQkr0yXiwLCbbNkhf8swmYlM8/viewform
 
@@ -53,7 +56,8 @@ instead (see the [README](https://github.com/slzn/ScreenOnAuto-releases#installa
 
 ## Leaving the Test
 
-To free your slot for someone else:
+To free your slot for someone else, open the **Leave** form **signed in with the account
+you want to remove** and submit:
 
 🔴 **Leave the test:** https://docs.google.com/forms/d/1GwlycvaZv2AfvPGCz5gVpiv7ZpwJJrrK-5QujHz2ySc/viewform
 

@@ -9,12 +9,13 @@
 
 ## 開始之前
 
-- 請使用**手機 Play 商店登入的同一個 Google 帳號**——用其他帳號將看不到此 App。
+- 表單會要求你**登入 Google**,並**自動記錄你登入的帳號**——不需要填寫任何欄位。
+  因此請務必以**手機 Play 商店登入的同一個 Google 帳號**登入;用其他帳號將看不到此 App。
 - **報名前**先把 **screenonauto@lzn.idv.tw** 加入通訊錄,以免確認信被過濾。
 
 ## 如何加入
 
-1. 填寫**加入**表單:
+1. 開啟**加入**表單,依提示登入後,勾選「記錄電子郵件地址」核取方塊並送出:
 
    🟢 **加入測試:** https://docs.google.com/forms/d/1fBWi5Qv8DocyJ9YhWX8-7mLQ60okDRw4kNrpyycxajE/viewform
 
@@ -37,7 +38,7 @@
 
 ## 退出測試
 
-若要把名額讓給其他人:
+若要把名額讓給其他人,請**以要退出的 Google 帳號登入**後開啟**退出**表單並送出:
 
 🔴 **退出測試:** https://docs.google.com/forms/d/1NmqeCP-HV299BTCBu56rhjHD6zkY5zgd1iiWH0B_JW0/viewform
 

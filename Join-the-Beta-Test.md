@@ -46,8 +46,7 @@ instead (see the [README](https://github.com/slzn/ScreenOnAuto-releases#installa
 >
 > If you don't see either email, check your **Spam** and **Promotions** folders and mark
 > it **"Not spam"**.
-
-> [!NOTE]
+>
 > After you opt in, it can take a few minutes before the app becomes available on the
 > Play Store for your account.
 

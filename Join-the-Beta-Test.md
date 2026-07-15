@@ -29,6 +29,7 @@ instead (see the [README](https://github.com/slzn/ScreenOnAuto-releases#installa
 2. You'll receive a confirmation email with an **opt-in link**. Open it and tap **Become a tester**.
 3. Open the Play Store link from the same email and install **ScreenOnAuto** as usual.
 4. **After installing**, open **Android Auto → Customize Launcher** and confirm you see the **three** ScreenOnAuto entries (full-screen, Legacy, and Media Controller). See [Verify in Android Auto](https://github.com/slzn/ScreenOnAuto-releases#verify-in-android-auto) for the full list and what to do if any is missing.
+5. You're all set — see **[How to Use](How-to-Use)** for starting the mirror in the car.
 
 ## After You Sign Up
 

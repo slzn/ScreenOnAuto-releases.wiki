@@ -41,4 +41,5 @@ adb shell appops set idv.lzn.screenonauto android:project_media default
 
 - **`error: device unauthorized`** — Look for the "Allow USB debugging?" dialog on your phone and tap **Allow**.
 - **Dialog still appears** — Force-stop ScreenOnAuto and relaunch. If it persists, revoke and re-grant using the commands above.
+- **Reinstalled the app (or switched between the Play and sideload channels)** — uninstalling clears the grant; re-run the grant command after reinstalling.
 - **Permission resets after reboot** — On some ROMs (e.g. MIUI/HyperOS), `appops` grants don't survive reboots. Re-run the command after each restart, or use ADB over Wi-Fi.

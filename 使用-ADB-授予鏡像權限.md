@@ -41,4 +41,5 @@ adb shell appops set idv.lzn.screenonauto android:project_media default
 
 - **`error: device unauthorized`** — 請查看手機上「允許 USB 偵錯？」的對話框並點選**允許**。
 - **對話框仍然出現** — 請強制停止 ScreenOnAuto 後重新啟動。若問題持續，先撤銷再重新授予權限。
+- **重新安裝過 App（或在 Play 版與 sideload 版之間切換）** — 解除安裝會清除此授權；重新安裝後請再執行一次授予指令。
 - **重新開機後權限被重置** — 部分 ROM（如 MIUI / HyperOS）重新開機後不保留 `appops` 授權。請在每次重新開機後重新執行指令，或考慮使用 Wi-Fi ADB。

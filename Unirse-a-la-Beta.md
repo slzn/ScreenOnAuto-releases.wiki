@@ -4,10 +4,7 @@
 
 *🌐 [Versión web de esta guía](https://screenonauto.lzn.idv.tw/docs/es/join-the-beta-test/)*
 
-Instala ScreenOnAuto mediante la lista de probadores beta de Google Play. Es
-**obligatorio en Android 14 o superior**; en **Android 13 o inferior** puedes usar este
-método o instalar el APK por sideload (consulta el
-[README](https://github.com/slzn/ScreenOnAuto-releases/blob/main/README.es.md#instalación)).
+Instala ScreenOnAuto mediante la lista de probadores beta de Google Play — **obligatorio en Android 14 o superior**.
 
 > [!NOTE]
 > Esto instala la **app ScreenOnAuto completa y oficial**. La lista de probadores
@@ -63,6 +60,7 @@ sesión iniciada en la cuenta que quieres eliminar** y envíalo:
 
 ## Notas
 
+- En **Android 13 o inferior**, unirse a la beta es opcional — también puedes instalar el APK por sideload (consulta la [README](https://github.com/slzn/ScreenOnAuto-releases/blob/main/README.es.md#instalación)).
 - Una versión instalada desde Play y un APK por sideload usan **certificados de firma
   distintos**, así que no pueden actualizarse entre sí en el mismo dispositivo. Para
   cambiar de canal, desinstala primero la existente.

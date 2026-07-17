@@ -4,7 +4,7 @@
 
 *🌐 [本文網頁版](https://screenonauto.lzn.idv.tw/docs/zh-TW/join-the-beta-test/)*
 
-透過 Google Play 的 beta 測試者名單安裝 ScreenOnAuto。**Android 14 以上(含)必須**用此方式;**Android 13 以下(含)**可改用此方式或 sideload 安裝 APK(見 [README](https://github.com/slzn/ScreenOnAuto-releases/blob/main/README.zh-TW.md#安裝步驟))。
+透過 Google Play 的 beta 測試者名單安裝 ScreenOnAuto——**Android 14 以上(含)必須**用此方式。
 
 > [!NOTE]
 > 這是安裝**完整的正式版 ScreenOnAuto**。Google 的 beta 測試者名單只是它的
@@ -44,4 +44,5 @@
 
 ## 注意事項
 
+- **Android 13 以下(含)**不一定要走 beta 名單,也可以改用 sideload 安裝 APK(見 [README](https://github.com/slzn/ScreenOnAuto-releases/blob/main/README.zh-TW.md#安裝步驟))。
 - Play 安裝版與 sideload 的 APK 使用**不同的簽署憑證**,因此無法在同一台裝置上互相更新。要切換管道請先解除安裝現有的那個。

@@ -4,9 +4,7 @@
 
 *🌐 [Web version of this guide](https://screenonauto.lzn.idv.tw/docs/en/join-the-beta-test/)*
 
-Install ScreenOnAuto through the Google Play beta-tester list. This is **required on
-Android 14 and above**; on **Android 13 and below** you can use this or sideload the APK
-instead (see the [README](https://github.com/slzn/ScreenOnAuto-releases#installation)).
+Install ScreenOnAuto through the Google Play beta-tester list — **required on Android 14 and above**.
 
 > [!NOTE]
 > This installs the **full, official ScreenOnAuto app**. Google's beta-tester
@@ -59,6 +57,7 @@ you want to remove** and submit:
 
 ## Notes
 
+- On **Android 13 and below**, joining the beta is optional — you can sideload the APK instead (see the [README](https://github.com/slzn/ScreenOnAuto-releases#installation)).
 - A Play-installed build and a sideloaded APK use **different signing certificates**, so
   they cannot update each other on the same device. To switch channels, uninstall the
   existing one first.

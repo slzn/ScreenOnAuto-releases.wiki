@@ -2,6 +2,8 @@
 
 *Other languages: [繁體中文](如何使用) | [Português (Brasil)](Como-Usar) | [Español](Cómo-Usar) | [Deutsch](Verwendung)*
 
+*🌐 [Web version of this guide](https://screenonauto.lzn.idv.tw/docs/en/how-to-use/)*
+
 This guide covers **starting the mirror once your phone is connected to the car** — the
 two mirror entries and how they differ, and the start-up flow step by step.
 

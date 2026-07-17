@@ -2,6 +2,8 @@
 
 *Otros idiomas: [English](Join-the-Beta-Test) | [繁體中文](加入-Beta-測試) | [Português (Brasil)](Participar-do-Teste-Beta) | [Deutsch](Beta-Test-beitreten)*
 
+*🌐 [Versión web de esta guía](https://screenonauto.lzn.idv.tw/docs/es/join-the-beta-test/)*
+
 Instala ScreenOnAuto mediante la lista de probadores beta de Google Play. Es
 **obligatorio en Android 14 o superior**; en **Android 13 o inferior** puedes usar este
 método o instalar el APK por sideload (consulta el

@@ -2,6 +2,8 @@
 
 *其他語言:[English](Grant-Mirror-Permission-via-ADB) | [Português (Brasil)](Conceder-Permissão-de-Espelhamento-via-ADB) | [Español](Conceder-Permiso-de-Duplicación-por-ADB) | [Deutsch](Spiegelungsberechtigung-per-ADB-erteilen)*
 
+*🌐 [本文網頁版](https://screenonauto.lzn.idv.tw/docs/zh-TW/grant-mirror-permission-via-adb/)*
+
 預設情況下，每次 ScreenOnAuto 開始螢幕鏡像時，Android 都會顯示權限確認對話框。
 透過 ADB 預先授予**螢幕擷取（MediaProjection）**權限，可讓此對話框不再出現。
 

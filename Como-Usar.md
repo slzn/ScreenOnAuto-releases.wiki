@@ -2,6 +2,8 @@
 
 *Outros idiomas: [English](How-to-Use) | [繁體中文](如何使用) | [Español](Cómo-Usar) | [Deutsch](Verwendung)*
 
+*🌐 [Versão web deste guia](https://screenonauto.lzn.idv.tw/docs/pt-BR/how-to-use/)*
+
 Este guia explica **como iniciar o espelhamento depois que o celular está conectado ao
 carro** — as duas entradas de espelhamento e suas diferenças, e o fluxo de início passo
 a passo.

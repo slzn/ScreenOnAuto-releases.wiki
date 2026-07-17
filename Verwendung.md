@@ -2,6 +2,8 @@
 
 *Andere Sprachen: [English](How-to-Use) | [繁體中文](如何使用) | [Português (Brasil)](Como-Usar) | [Español](Cómo-Usar)*
 
+*🌐 [Webversion dieser Anleitung](https://screenonauto.lzn.idv.tw/docs/de/how-to-use/)*
+
 Diese Anleitung erklärt, **wie du die Spiegelung startest, sobald das Telefon mit dem
 Auto verbunden ist** — die beiden Spiegelungs-Einträge und ihre Unterschiede sowie der
 Startablauf Schritt für Schritt.

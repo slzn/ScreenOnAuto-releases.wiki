@@ -2,6 +2,8 @@
 
 *其他語言:[English](Join-the-Beta-Test) | [Português (Brasil)](Participar-do-Teste-Beta) | [Español](Unirse-a-la-Beta) | [Deutsch](Beta-Test-beitreten)*
 
+*🌐 [本文網頁版](https://screenonauto.lzn.idv.tw/docs/zh-TW/join-the-beta-test/)*
+
 透過 Google Play 的 beta 測試者名單安裝 ScreenOnAuto。**Android 14 以上(含)必須**用此方式;**Android 13 以下(含)**可改用此方式或 sideload 安裝 APK(見 [README](https://github.com/slzn/ScreenOnAuto-releases/blob/main/README.zh-TW.md#安裝步驟))。
 
 > [!NOTE]

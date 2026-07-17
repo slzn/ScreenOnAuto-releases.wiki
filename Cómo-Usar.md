@@ -2,6 +2,8 @@
 
 *Otros idiomas: [English](How-to-Use) | [繁體中文](如何使用) | [Português (Brasil)](Como-Usar) | [Deutsch](Verwendung)*
 
+*🌐 [Versión web de esta guía](https://screenonauto.lzn.idv.tw/docs/es/how-to-use/)*
+
 Esta guía explica **cómo iniciar la duplicación una vez que el teléfono está conectado
 al coche** — las dos entradas de duplicación y sus diferencias, y el flujo de inicio
 paso a paso.

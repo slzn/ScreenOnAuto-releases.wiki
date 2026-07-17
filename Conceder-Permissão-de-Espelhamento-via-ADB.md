@@ -2,6 +2,8 @@
 
 *Outros idiomas: [English](Grant-Mirror-Permission-via-ADB) | [繁體中文](使用-ADB-授予鏡像權限) | [Español](Conceder-Permiso-de-Duplicación-por-ADB) | [Deutsch](Spiegelungsberechtigung-per-ADB-erteilen)*
 
+*🌐 [Versão web deste guia](https://screenonauto.lzn.idv.tw/docs/pt-BR/grant-mirror-permission-via-adb/)*
+
 Por padrão, o Android mostra um diálogo de permissão toda vez que o ScreenOnAuto inicia
 o espelhamento de tela. Você pode conceder previamente a permissão de **Captura de tela
 (MediaProjection)** via ADB para que o diálogo nunca mais apareça.

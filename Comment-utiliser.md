@@ -1,6 +1,6 @@
 # Comment utiliser
 
-*Autres langues : [English](How-to-Use) | [繁體中文](如何使用) | [Português (Brasil)](Como-Usar) | [Español](Cómo-Usar) | [Deutsch](Verwendung) | [Italiano](Come-si-usa)*
+*Autres langues : [English](How-to-Use) | [繁體中文](如何使用) | [Português (Brasil)](Como-Usar) | [Español](Cómo-Usar) | [Deutsch](Verwendung) | [Italiano](Come-si-usa) | [Türkçe](Nasıl-Kullanılır)*
 
 *🌐 [Version web de ce guide](https://screenonauto.lzn.idv.tw/docs/fr/how-to-use/)*
 

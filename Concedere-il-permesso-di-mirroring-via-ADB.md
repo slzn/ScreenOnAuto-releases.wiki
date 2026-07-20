@@ -1,6 +1,6 @@
 # Concedere il permesso di mirroring via ADB
 
-*Altre lingue: [English](Grant-Mirror-Permission-via-ADB) | [繁體中文](使用-ADB-授予鏡像權限) | [Português (Brasil)](Conceder-Permissão-de-Espelhamento-via-ADB) | [Español](Conceder-Permiso-de-Duplicación-por-ADB) | [Deutsch](Spiegelungsberechtigung-per-ADB-erteilen) | [Français](Accorder-la-permission-de-duplication-via-ADB)*
+*Altre lingue: [English](Grant-Mirror-Permission-via-ADB) | [繁體中文](使用-ADB-授予鏡像權限) | [Português (Brasil)](Conceder-Permissão-de-Espelhamento-via-ADB) | [Español](Conceder-Permiso-de-Duplicación-por-ADB) | [Deutsch](Spiegelungsberechtigung-per-ADB-erteilen) | [Français](Accorder-la-permission-de-duplication-via-ADB) | [Türkçe](ADB-ile-Yansıtma-İzni-Verme)*
 
 *🌐 [Versione web di questa guida](https://screenonauto.lzn.idv.tw/docs/it/grant-mirror-permission-via-adb/)*
 

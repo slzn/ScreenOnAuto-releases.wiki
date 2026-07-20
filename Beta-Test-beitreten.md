@@ -26,7 +26,7 @@ Installiere ScreenOnAuto über die Beta-Tester-Liste von Google Play — auf **A
 1. Öffne das **Anmeldeformular**, melde dich falls nötig an, setze das
    Häkchen zur Erfassung deiner E-Mail-Adresse und sende ab:
 
-   🟢 **Am Test teilnehmen:** https://docs.google.com/forms/d/1AtU0rkwT8fgaS4aty3nfIk7XLbFeC2umzTRABA2I7nY/viewform
+   🟢 **Am Test teilnehmen:** <https://docs.google.com/forms/d/1AtU0rkwT8fgaS4aty3nfIk7XLbFeC2umzTRABA2I7nY/viewform>
 
 2. Du erhältst eine Bestätigungs-E-Mail mit einem **Teilnahme-Link (Opt-in)**. Öffne ihn und tippe auf **Become a tester**.
 3. Öffne den Play-Store-Link aus derselben E-Mail und installiere **ScreenOnAuto** wie gewohnt.
@@ -56,7 +56,7 @@ Installiere ScreenOnAuto über die Beta-Tester-Liste von Google Play — auf **A
 Um deinen Platz für jemand anderen freizugeben, öffne das **Austrittsformular**,
 **angemeldet mit dem Konto, das entfernt werden soll**, und sende ab:
 
-🔴 **Test verlassen:** https://docs.google.com/forms/d/13VQcvnjWEf4bn2xv4aYx5AOLhHJ44Euq2akqy3KiJls/viewform
+🔴 **Test verlassen:** <https://docs.google.com/forms/d/13VQcvnjWEf4bn2xv4aYx5AOLhHJ44Euq2akqy3KiJls/viewform>
 
 ## Hinweise
 

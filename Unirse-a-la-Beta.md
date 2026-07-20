@@ -26,7 +26,7 @@ Instala ScreenOnAuto mediante la lista de probadores beta de Google Play — **o
 1. Abre el formulario de **inscripción**, inicia sesión si se te pide,
    marca la casilla que registra tu correo y envíalo:
 
-   🟢 **Unirse a la prueba:** https://docs.google.com/forms/d/1moU5KXBuTlm3XHGUDvb4amDSOXspNG38ZmTjwNo8e3s/viewform
+   🟢 **Unirse a la prueba:** <https://docs.google.com/forms/d/1moU5KXBuTlm3XHGUDvb4amDSOXspNG38ZmTjwNo8e3s/viewform>
 
 2. Recibirás un correo de confirmación con un **enlace de participación (opt-in)**. Ábrelo y pulsa **Become a tester**.
 3. Abre el enlace de Play Store del mismo correo e instala **ScreenOnAuto** normalmente.
@@ -56,7 +56,7 @@ Instala ScreenOnAuto mediante la lista de probadores beta de Google Play — **o
 Para liberar tu plaza para otra persona, abre el formulario de **salida** **con la
 sesión iniciada en la cuenta que quieres eliminar** y envíalo:
 
-🔴 **Salir de la prueba:** https://docs.google.com/forms/d/1DjD3Guk2_65hCnT3aEweEXvZw7R5WsDGl600vKsxQ5c/viewform
+🔴 **Salir de la prueba:** <https://docs.google.com/forms/d/1DjD3Guk2_65hCnT3aEweEXvZw7R5WsDGl600vKsxQ5c/viewform>
 
 ## Notas
 

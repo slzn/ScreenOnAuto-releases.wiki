@@ -1,6 +1,6 @@
 # Nasıl Kullanılır
 
-*Diğer diller: [English](How-to-Use) | [繁體中文](如何使用) | [Português (Brasil)](Como-Usar) | [Español](Cómo-Usar) | [Deutsch](Verwendung) | [Français](Comment-utiliser) | [Italiano](Come-si-usa)*
+*Diğer diller: [English](How-to-Use) | [繁體中文](如何使用) | [Português (Brasil)](Como-Usar) | [Español](Cómo-Usar) | [Deutsch](Verwendung) | [Français](Comment-utiliser) | [Italiano](Come-si-usa) | [العربية](طريقة-الاستخدام)*
 
 *🌐 [Bu kılavuzun web sürümü](https://screenonauto.lzn.idv.tw/docs/tr/how-to-use/)*
 

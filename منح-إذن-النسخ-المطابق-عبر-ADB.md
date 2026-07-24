@@ -1,3 +1,5 @@
+<div dir="rtl">
+
 # منح إذن النسخ المطابق عبر ADB
 
 *لغات أخرى: [English](Grant-Mirror-Permission-via-ADB) | [繁體中文](使用-ADB-授予鏡像權限) | [Português (Brasil)](Conceder-Permissão-de-Espelhamento-via-ADB) | [Español](Conceder-Permiso-de-Duplicación-por-ADB) | [Deutsch](Spiegelungsberechtigung-per-ADB-erteilen) | [Français](Accorder-la-permission-de-duplication-via-ADB) | [Italiano](Concedere-il-permesso-di-mirroring-via-ADB) | [Türkçe](ADB-ile-Yansıtma-İzni-Verme)*
@@ -19,17 +21,13 @@
 
 2. تأكد من أن ADB يرى جهازك:
 
-   ```
-   adb devices
-   ```
+   <pre dir="ltr">adb devices</pre>
 
    ينبغي أن يظهر جهازك بالحالة `device` (لا `unauthorized`).
 
 3. امنح الإذن:
 
-   ```
-   adb shell appops set idv.lzn.screenonauto android:project_media allow
-   ```
+   <pre dir="ltr">adb shell appops set idv.lzn.screenonauto android:project_media allow</pre>
 
 4. شغِّل ScreenOnAuto وابدأ النسخ المطابق — ينبغي ألا تظهر نافذة الإذن بعد الآن.
 
@@ -37,9 +35,7 @@
 
 لاستعادة السلوك الافتراضي (ظهور النافذة كل مرة):
 
-```
-adb shell appops set idv.lzn.screenonauto android:project_media default
-```
+<pre dir="ltr">adb shell appops set idv.lzn.screenonauto android:project_media default</pre>
 
 ## استكشاف الأخطاء
 
@@ -47,3 +43,5 @@ adb shell appops set idv.lzn.screenonauto android:project_media default
 - **النافذة ما زالت تظهر** — أوقف ScreenOnAuto قسريًا وأعد تشغيله. إن استمرت المشكلة فألغِ الإذن وامنحه مجددًا بالأمرين أعلاه.
 - **أعدت تثبيت التطبيق (أو بدّلت بين قناتَي Play والتثبيت اليدوي)** — الحذف يمسح الإذن؛ أعد تنفيذ أمر المنح بعد إعادة التثبيت.
 - **الإذن يُعاد ضبطه بعد إعادة التشغيل** — على بعض الأنظمة (مثل MIUI/HyperOS) لا تبقى أذونات `appops` بعد إعادة التشغيل. أعد تنفيذ الأمر بعد كل إعادة تشغيل، أو استخدم ADB عبر Wi-Fi.
+
+</div>

@@ -30,7 +30,7 @@ Instale o ScreenOnAuto pela lista de testadores beta do Google Play — **obriga
 
 2. Você receberá um e-mail de confirmação com um **link de participação (opt-in)**. Abra-o e toque em **Become a tester**.
 3. Abra o link da Play Store no mesmo e-mail e instale o **ScreenOnAuto** normalmente.
-4. **Depois de instalar**, abra **Android Auto → Personalizar tela de início** e confirme que as **três** entradas do ScreenOnAuto aparecem (tela cheia, Legacy e Media Controller). Veja [Verificar no Android Auto](https://github.com/slzn/ScreenOnAuto-releases/blob/main/README.pt-BR.md#verificar-no-android-auto) para a lista completa e o que fazer se alguma faltar.
+4. **Depois de instalar**, abra **Android Auto → Personalizar tela de início** e confirme que as **três** entradas do ScreenOnAuto aparecem (tela cheia, Legacy e Media Controller). Veja [Verificar no Android Auto](https://github.com/slzn/ScreenOnAuto-releases/blob/main/.github/README.pt-BR.md#verificar-no-android-auto) para a lista completa e o que fazer se alguma faltar.
 5. Tudo pronto — veja **[Como Usar](Como-Usar)** para iniciar o espelhamento no carro.
 
 ## Depois de se inscrever
@@ -60,7 +60,7 @@ conta que deseja remover** e envie:
 
 ## Observações
 
-- No **Android 13 ou inferior**, entrar no beta é opcional — você também pode fazer sideload do APK (veja o [README](https://github.com/slzn/ScreenOnAuto-releases/blob/main/README.pt-BR.md#instalação)).
+- No **Android 13 ou inferior**, entrar no beta é opcional — você também pode fazer sideload do APK (veja o [README](https://github.com/slzn/ScreenOnAuto-releases/blob/main/.github/README.pt-BR.md#instalação)).
 - Uma versão instalada pelo Play e um APK em sideload usam **certificados de assinatura
   diferentes**, então uma não atualiza a outra no mesmo aparelho. Para trocar de canal,
   desinstale a existente primeiro.

@@ -30,7 +30,7 @@ Instala ScreenOnAuto mediante la lista de probadores beta de Google Play — **o
 
 2. Recibirás un correo de confirmación con un **enlace de participación (opt-in)**. Ábrelo y pulsa **Become a tester**.
 3. Abre el enlace de Play Store del mismo correo e instala **ScreenOnAuto** normalmente.
-4. **Tras instalar**, abre **Android Auto → Personalizar menú de aplicaciones** y confirma que aparecen las **tres** entradas de ScreenOnAuto (pantalla completa, Legacy y Media Controller). Consulta [Verificar en Android Auto](https://github.com/slzn/ScreenOnAuto-releases/blob/main/README.es.md#verificar-en-android-auto) para la lista completa y qué hacer si falta alguna.
+4. **Tras instalar**, abre **Android Auto → Personalizar menú de aplicaciones** y confirma que aparecen las **tres** entradas de ScreenOnAuto (pantalla completa, Legacy y Media Controller). Consulta [Verificar en Android Auto](https://github.com/slzn/ScreenOnAuto-releases/blob/main/.github/README.es.md#verificar-en-android-auto) para la lista completa y qué hacer si falta alguna.
 5. Todo listo — consulta **[Cómo Usar](Cómo-Usar)** para iniciar la duplicación en el coche.
 
 ## Después de inscribirte
@@ -60,7 +60,7 @@ sesión iniciada en la cuenta que quieres eliminar** y envíalo:
 
 ## Notas
 
-- En **Android 13 o inferior**, unirse a la beta es opcional — también puedes instalar el APK por sideload (consulta la [README](https://github.com/slzn/ScreenOnAuto-releases/blob/main/README.es.md#instalación)).
+- En **Android 13 o inferior**, unirse a la beta es opcional — también puedes instalar el APK por sideload (consulta la [README](https://github.com/slzn/ScreenOnAuto-releases/blob/main/.github/README.es.md#instalación)).
 - Una versión instalada desde Play y un APK por sideload usan **certificados de firma
   distintos**, así que no pueden actualizarse entre sí en el mismo dispositivo. Para
   cambiar de canal, desinstala primero la existente.

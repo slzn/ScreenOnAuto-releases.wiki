@@ -30,7 +30,7 @@ Installez ScreenOnAuto via la liste de testeurs bêta de Google Play — **oblig
 
 2. Vous recevrez un e-mail de confirmation avec un **lien d'opt-in**. Ouvrez-le et touchez **Devenir testeur**.
 3. Ouvrez le lien Play Store du même e-mail et installez **ScreenOnAuto** normalement.
-4. **Après l'installation**, ouvrez **Android Auto → Personnaliser le lanceur** et vérifiez que les **trois** entrées ScreenOnAuto apparaissent (plein écran, Legacy et Media Controller). Voir [Vérifier dans Android Auto](https://github.com/slzn/ScreenOnAuto-releases/blob/main/README.fr.md#vérifier-dans-android-auto) pour la liste complète et quoi faire s'il en manque une.
+4. **Après l'installation**, ouvrez **Android Auto → Personnaliser le lanceur** et vérifiez que les **trois** entrées ScreenOnAuto apparaissent (plein écran, Legacy et Media Controller). Voir [Vérifier dans Android Auto](https://github.com/slzn/ScreenOnAuto-releases/blob/main/.github/README.fr.md#vérifier-dans-android-auto) pour la liste complète et quoi faire s'il en manque une.
 5. C'est prêt — consultez **[Comment utiliser](Comment-utiliser)** pour démarrer la duplication dans la voiture.
 
 ## Après l'inscription
@@ -60,7 +60,7 @@ retirer** et envoyez :
 
 ## Remarques
 
-- Sur **Android 13 et moins**, rejoindre la bêta est facultatif — vous pouvez aussi installer l'APK en sideload (voir le [README](https://github.com/slzn/ScreenOnAuto-releases/blob/main/README.fr.md#installation)).
+- Sur **Android 13 et moins**, rejoindre la bêta est facultatif — vous pouvez aussi installer l'APK en sideload (voir le [README](https://github.com/slzn/ScreenOnAuto-releases/blob/main/.github/README.fr.md#installation)).
 - Une version installée via Play et un APK en sideload utilisent des **certificats de
   signature différents** : ils ne peuvent pas se mettre à jour l'un l'autre sur le même
   appareil. Pour changer de canal, désinstallez d'abord la version existante.

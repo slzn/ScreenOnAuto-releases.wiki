@@ -30,7 +30,7 @@ ScreenOnAuto'yu Google Play beta test kullanıcısı listesi üzerinden yükleyi
 
 2. **Katılım bağlantısı** içeren bir onay e-postası alacaksınız. Bağlantıyı açın ve **Test kullanıcısı ol**'a dokunun.
 3. Aynı e-postadaki Play Store bağlantısını açın ve **ScreenOnAuto**'yu normal şekilde yükleyin.
-4. **Yükledikten sonra** **Android Auto → Başlatıcıyı özelleştir**'i açın ve **üç** ScreenOnAuto girişini gördüğünüzü doğrulayın (tam ekran, Legacy ve Media Controller). Tam liste ve eksik giriş olursa yapılacaklar için [Android Auto'da doğrulama](https://github.com/slzn/ScreenOnAuto-releases/blob/main/README.tr.md#android-autoda-doğrulama) bölümüne bakın.
+4. **Yükledikten sonra** **Android Auto → Başlatıcıyı özelleştir**'i açın ve **üç** ScreenOnAuto girişini gördüğünüzü doğrulayın (tam ekran, Legacy ve Media Controller). Tam liste ve eksik giriş olursa yapılacaklar için [Android Auto'da doğrulama](https://github.com/slzn/ScreenOnAuto-releases/blob/main/.github/README.tr.md#android-autoda-doğrulama) bölümüne bakın.
 5. Hazırsınız — arabada yansıtmayı başlatmak için **[Nasıl Kullanılır](Nasıl-Kullanılır)** kılavuzuna bakın.
 
 ## Kaydolduktan Sonra
@@ -59,7 +59,7 @@ hesapla oturum açmış olarak** açın ve gönderin:
 
 ## Notlar
 
-- **Android 13 ve altında** betaya katılmak isteğe bağlıdır — bunun yerine APK'yı elle de yükleyebilirsiniz (bkz. [README](https://github.com/slzn/ScreenOnAuto-releases/blob/main/README.tr.md#kurulum)).
+- **Android 13 ve altında** betaya katılmak isteğe bağlıdır — bunun yerine APK'yı elle de yükleyebilirsiniz (bkz. [README](https://github.com/slzn/ScreenOnAuto-releases/blob/main/.github/README.tr.md#kurulum)).
 - Play üzerinden yüklenen sürüm ile elle yüklenen APK **farklı imza sertifikaları**
   kullanır; aynı cihazda birbirini güncelleyemezler. Kanal değiştirmek için önce
   mevcut olanı kaldırın.

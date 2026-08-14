@@ -11,6 +11,7 @@
 - [Partecipare al beta test](Partecipare-al-beta-test) — Installazione tramite il canale di test interno del Play Store (obbligatorio su Android 14+); modulo e passaggi.
 - [Beta Testine Katılın](Beta-Testine-Katılın) — Play Store dahilî test kanalı üzerinden kurulum (Android 14+ için zorunlu); kayıt formu ve adımlar.
 - <span dir="rtl">[الانضمام إلى الاختبار التجريبي](الانضمام-إلى-الاختبار-التجريبي) — التثبيت عبر قناة الاختبار الداخلي في متجر Play (إلزامي على Android 14+)؛ نموذج التسجيل والخطوات.</span>
+- [베타 테스트 참여](베타-테스트-참여) — Play 스토어 내부 테스트 트랙으로 설치(Android 14 이상에서는 필수); 신청 양식과 단계.
 - [How to Use](How-to-Use) — Starting the mirror once the phone is connected: the two mirror entries and their differences, plus the start-up flow step by step.
 - [如何使用](如何使用) — 手機連上車機後如何啟動鏡像:兩個鏡像入口與差異,以及逐步啟動流程。
 - [Como Usar](Como-Usar) — Como iniciar o espelhamento com o celular conectado: as duas entradas e suas diferenças, e o fluxo de início passo a passo.
@@ -20,6 +21,7 @@
 - [Come si usa](Come-si-usa) — Avviare il mirroring con il telefono collegato: le due voci e le loro differenze, e la procedura di avvio passo passo.
 - [Nasıl Kullanılır](Nasıl-Kullanılır) — Telefon bağlıyken yansıtmayı başlatma: iki yansıtma girişi ve farkları, adım adım başlatma akışı.
 - <span dir="rtl">[طريقة الاستخدام](طريقة-الاستخدام) — بدء النسخ المطابق بعد اتصال الهاتف: الإدخالان والفروق بينهما، وخطوات البدء واحدة واحدة.</span>
+- [사용 방법](사용-방법) — 휴대전화를 연결한 뒤 미러링 시작하기: 두 미러링 항목의 차이와 단계별 시작 절차.
 - [Grant Mirror Permission via ADB](Grant-Mirror-Permission-via-ADB) — Pre-grant screen capture permission so the dialog does not appear each time you start mirroring.
 - [使用 ADB 授予鏡像權限](使用-ADB-授予鏡像權限) — 透過 ADB 預先授予螢幕擷取權限，讓鏡像啟動時不再顯示對話框。
 - [Conceder Permissão de Espelhamento via ADB](Conceder-Permissão-de-Espelhamento-via-ADB) — Conceda a permissão de captura de tela via ADB para o diálogo não aparecer a cada início.
@@ -29,3 +31,4 @@
 - [Concedere il permesso di mirroring via ADB](Concedere-il-permesso-di-mirroring-via-ADB) — Pre-concedi l'autorizzazione di cattura schermo via ADB così la finestra non compare a ogni avvio.
 - [ADB ile Yansıtma İzni Verme](ADB-ile-Yansıtma-İzni-Verme) — Ekran kaydı iznini ADB ile önceden verin; izin penceresi her başlatmada bir daha görünmesin.
 - <span dir="rtl">[منح إذن النسخ المطابق عبر ADB](منح-إذن-النسخ-المطابق-عبر-ADB) — امنح إذن تسجيل الشاشة مسبقًا عبر ADB فلا تظهر نافذة الإذن عند كل بدء للنسخ المطابق.</span>
+- [ADB로 미러링 권한 부여](ADB로-미러링-권한-부여) — 화면 캡처 권한을 미리 부여해, 미러링을 시작할 때마다 대화상자가 나타나지 않게 합니다.

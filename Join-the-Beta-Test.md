@@ -1,6 +1,6 @@
 # Join the Beta Test
 
-*Other languages: [繁體中文](加入-Beta-測試) | [Português (Brasil)](Participar-do-Teste-Beta) | [Español](Unirse-a-la-Beta) | [Deutsch](Beta-Test-beitreten) | [Français](Rejoindre-le-test-bêta) | [Italiano](Partecipare-al-beta-test) | [Türkçe](Beta-Testine-Katılın) | [العربية](الانضمام-إلى-الاختبار-التجريبي)*
+*Other languages: [繁體中文](加入-Beta-測試) | [Português (Brasil)](Participar-do-Teste-Beta) | [Español](Unirse-a-la-Beta) | [Deutsch](Beta-Test-beitreten) | [Français](Rejoindre-le-test-bêta) | [Italiano](Partecipare-al-beta-test) | [Türkçe](Beta-Testine-Katılın) | [العربية](الانضمام-إلى-الاختبار-التجريبي) | [한국어](베타-테스트-참여)*
 
 *🌐 [Web version of this guide](https://screenonauto.lzn.idv.tw/docs/en/join-the-beta-test/)*
 

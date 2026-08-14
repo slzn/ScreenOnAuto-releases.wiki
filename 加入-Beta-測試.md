@@ -21,8 +21,7 @@
 
 1. 開啟**加入**表單,依提示登入後,勾選「記錄電子郵件地址」核取方塊並送出:
 
-   🟢 **加入測試:** <https://docs.google.com/forms/d/1fBWi5Qv8DocyJ9YhWX8-7mLQ60okDRw4kNrpyycxajE/viewform>
-
+   🟢 **[加入測試](https://docs.google.com/forms/d/1fBWi5Qv8DocyJ9YhWX8-7mLQ60okDRw4kNrpyycxajE/viewform)**
 2. 你會收到一封確認信,內含**加入測試連結(opt-in link)**。點開並按**成為測試者(Become a tester)**。
 3. 從同一封信裡的 Play 商店連結進入,照一般方式安裝 **ScreenOnAuto**。
 4. **安裝完成後**,到手機的 **Android Auto → 自訂啟動器**,確認看得到**三個** ScreenOnAuto 項目(全螢幕、Legacy、媒體控制器)。完整清單與缺項處理請見 [在 Android Auto 中驗證](https://github.com/slzn/ScreenOnAuto-releases/blob/main/.github/README.zh-TW.md#在-android-auto-中驗證)。
@@ -40,8 +39,7 @@
 
 若要把名額讓給其他人,請**以要退出的 Google 帳號登入**後開啟**退出**表單並送出:
 
-🔴 **退出測試:** <https://docs.google.com/forms/d/1NmqeCP-HV299BTCBu56rhjHD6zkY5zgd1iiWH0B_JW0/viewform>
-
+🔴 **[退出測試](https://docs.google.com/forms/d/1NmqeCP-HV299BTCBu56rhjHD6zkY5zgd1iiWH0B_JW0/viewform)**
 ## 注意事項
 
 - **Android 13 以下(含)**不一定要走 beta 名單,也可以改用 sideload 安裝 APK(見 [README](https://github.com/slzn/ScreenOnAuto-releases/blob/main/.github/README.zh-TW.md#安裝步驟))。

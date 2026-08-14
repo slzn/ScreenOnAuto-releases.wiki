@@ -26,8 +26,7 @@ ScreenOnAuto'yu Google Play beta test kullanıcısı listesi üzerinden yükleyi
 1. **Katılım** formunu açın, istenirse oturum açın, e-postanızı kaydeden kutucuğu
    işaretleyin ve gönderin:
 
-   🟢 **Teste katıl:** <https://docs.google.com/forms/d/1NbWZzm__eYXzPb1aFfa3j6aZTpo4Ke0G2bzd03cFAVE/viewform>
-
+   🟢 **[Teste katıl](https://docs.google.com/forms/d/1NbWZzm__eYXzPb1aFfa3j6aZTpo4Ke0G2bzd03cFAVE/viewform)**
 2. **Katılım bağlantısı** içeren bir onay e-postası alacaksınız. Bağlantıyı açın ve **Test kullanıcısı ol**'a dokunun.
 3. Aynı e-postadaki Play Store bağlantısını açın ve **ScreenOnAuto**'yu normal şekilde yükleyin.
 4. **Yükledikten sonra** **Android Auto → Başlatıcıyı özelleştir**'i açın ve **üç** ScreenOnAuto girişini gördüğünüzü doğrulayın (tam ekran, Legacy ve Media Controller). Tam liste ve eksik giriş olursa yapılacaklar için [Android Auto'da doğrulama](https://github.com/slzn/ScreenOnAuto-releases/blob/main/.github/README.tr.md#android-autoda-doğrulama) bölümüne bakın.
@@ -55,8 +54,7 @@ ScreenOnAuto'yu Google Play beta test kullanıcısı listesi üzerinden yükleyi
 Yerinizi bir başkasına bırakmak için **Ayrılma** formunu **kaldırmak istediğiniz
 hesapla oturum açmış olarak** açın ve gönderin:
 
-🔴 **Testten ayrıl:** <https://docs.google.com/forms/d/1CaLlyfOFeduNU22GN9rufE4R-NlEEx3KExDPOvjawZ0/viewform>
-
+🔴 **[Testten ayrıl](https://docs.google.com/forms/d/1CaLlyfOFeduNU22GN9rufE4R-NlEEx3KExDPOvjawZ0/viewform)**
 ## Notlar
 
 - **Android 13 ve altında** betaya katılmak isteğe bağlıdır — bunun yerine APK'yı elle de yükleyebilirsiniz (bkz. [README](https://github.com/slzn/ScreenOnAuto-releases/blob/main/.github/README.tr.md#kurulum)).

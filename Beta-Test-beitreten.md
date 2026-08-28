@@ -29,7 +29,7 @@ Installiere ScreenOnAuto über die Beta-Tester-Liste von Google Play — auf **A
    🟢 **[Am Test teilnehmen](https://docs.google.com/forms/d/1AtU0rkwT8fgaS4aty3nfIk7XLbFeC2umzTRABA2I7nY/viewform)**
 2. Du erhältst eine Bestätigungs-E-Mail mit einem **Teilnahme-Link (Opt-in)**. Öffne ihn und tippe auf **Become a tester**.
 3. Öffne den Play-Store-Link aus derselben E-Mail und installiere **ScreenOnAuto** wie gewohnt.
-4. **Nach der Installation** öffne **Android Auto → Launcher anpassen** und prüfe, ob die **drei** ScreenOnAuto-Einträge erscheinen (Vollbild, Legacy und Media Controller). Siehe [In Android Auto überprüfen](https://github.com/slzn/ScreenOnAuto-releases/blob/main/.github/README.de.md#in-android-auto-überprüfen) für die vollständige Liste und was zu tun ist, wenn einer fehlt.
+4. **Nach der Installation** öffne **Android Auto → Launcher anpassen** und prüfe, ob die **zwei** ScreenOnAuto-Einträge erscheinen (Vollbild und Legacy). Ein dritter Eintrag, **Media Controller**, erscheint nur bei älteren Android-Auto-Versionen — bei neueren fehlt er absichtlich, und das ist in Ordnung. Siehe [In Android Auto überprüfen](https://github.com/slzn/ScreenOnAuto-releases/blob/main/.github/README.de.md#in-android-auto-überprüfen) für die vollständige Liste und was zu tun ist, wenn einer der beiden fehlt.
 5. Fertig — siehe **[Verwendung](Verwendung)** zum Starten der Spiegelung im Auto.
 
 ## Nach der Anmeldung

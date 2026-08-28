@@ -29,7 +29,7 @@ ScreenOnAuto'yu Google Play beta test kullanıcısı listesi üzerinden yükleyi
    🟢 **[Teste katıl](https://docs.google.com/forms/d/1NbWZzm__eYXzPb1aFfa3j6aZTpo4Ke0G2bzd03cFAVE/viewform)**
 2. **Katılım bağlantısı** içeren bir onay e-postası alacaksınız. Bağlantıyı açın ve **Test kullanıcısı ol**'a dokunun.
 3. Aynı e-postadaki Play Store bağlantısını açın ve **ScreenOnAuto**'yu normal şekilde yükleyin.
-4. **Yükledikten sonra** **Android Auto → Başlatıcıyı özelleştir**'i açın ve **üç** ScreenOnAuto girişini gördüğünüzü doğrulayın (tam ekran, Legacy ve Media Controller). Tam liste ve eksik giriş olursa yapılacaklar için [Android Auto'da doğrulama](https://github.com/slzn/ScreenOnAuto-releases/blob/main/.github/README.tr.md#android-autoda-doğrulama) bölümüne bakın.
+4. **Yükledikten sonra** **Android Auto → Başlatıcıyı özelleştir**'i açın ve **iki** ScreenOnAuto girişini gördüğünüzü doğrulayın (tam ekran ve Legacy). Üçüncü bir giriş olan **Media Controller** yalnızca eski Android Auto sürümlerinde görünür; yeni sürümlerde tasarım gereği görünmez ve bu normaldir. Tam liste ve bu iki girişten biri eksik olursa yapılacaklar için [Android Auto'da doğrulama](https://github.com/slzn/ScreenOnAuto-releases/blob/main/.github/README.tr.md#android-autoda-doğrulama) bölümüne bakın.
 5. Hazırsınız — arabada yansıtmayı başlatmak için **[Nasıl Kullanılır](Nasıl-Kullanılır)** kılavuzuna bakın.
 
 ## Kaydolduktan Sonra

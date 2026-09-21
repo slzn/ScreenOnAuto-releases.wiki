@@ -29,7 +29,7 @@ alanlara benzer bir "intent gönder" eylemiyle:
 |---|---|
 | Action | yukarıdaki üç eylemden biri |
 | Package | `idv.lzn.screenonauto` |
-| Class | `idv.lzn.screenonauto.MirrorControlActivity` (yayın için `…MirrorControlReceiver`) |
+| Class | `idv.lzn.screenonauto.MirrorControlActivity` (veya yayın için `…MirrorControlReceiver`) |
 | Target | Activity (veya Broadcast) |
 
 Aksi için bir nedeniniz yoksa Activity'yi kullanın — sonraki iki bölüm farkı ve yayının neden

@@ -33,3 +33,12 @@
 - <span dir="rtl">[منح إذن النسخ المطابق عبر ADB](منح-إذن-النسخ-المطابق-عبر-ADB) — امنح إذن تسجيل الشاشة مسبقًا عبر ADB فلا تظهر نافذة الإذن عند كل بدء للنسخ المطابق.</span>
 - [ADB로 미러링 권한 부여](ADB로-미러링-권한-부여) — 화면 캡처 권한을 미리 부여해, 미러링을 시작할 때마다 대화상자가 나타나지 않게 합니다.
 - [Control Mirroring from Another App](Control-Mirroring-from-Another-App) — Start, stop or toggle the mirror with an intent, from an automation app, a shortcut or ADB.
+- [從其他應用程式控制鏡像](從其他應用程式控制鏡像) — 以 Intent 啟動、停止或切換鏡像 —— 可來自自動化應用程式、捷徑或 ADB。
+- [Controlar o Espelhamento a partir de Outro App](Controlar-o-Espelhamento-a-partir-de-Outro-App) — Inicie, pare ou alterne o espelhamento com um intent, de um app de automação, um atalho ou ADB.
+- [Controlar la Duplicación desde Otra App](Controlar-la-Duplicación-desde-Otra-App) — Inicia, detén o alterna la duplicación con un intent, desde una app de automatización, un acceso directo o ADB.
+- [Spiegelung aus einer anderen App steuern](Spiegelung-aus-einer-anderen-App-steuern) — Spiegelung per Intent starten, stoppen oder umschalten — aus einer Automatisierungs-App, einer Verknüpfung oder per ADB.
+- [Contrôler la duplication depuis une autre application](Contrôler-la-duplication-depuis-une-autre-application) — Démarrez, arrêtez ou basculez la duplication avec un intent, depuis une application d'automatisation, un raccourci ou ADB.
+- [Controllare il mirroring da altre app](Controllare-il-mirroring-da-altre-app) — Avvia, ferma o commuta il mirroring con un intent, da un'app di automazione, una scorciatoia o ADB.
+- [Yansıtmayı Başka Bir Uygulamadan Kontrol Etme](Yansıtmayı-Başka-Bir-Uygulamadan-Kontrol-Etme) — Yansıtmayı bir intent ile başlatın, durdurun veya değiştirin — otomasyon uygulamasından, kısayoldan veya ADB'den.
+- <span dir="rtl">[التحكم في النسخ المطابق من تطبيق آخر](التحكم-في-النسخ-المطابق-من-تطبيق-آخر) — ابدأ النسخ المطابق أو أوقفه أو بدّل حالته بنية واحدة، من تطبيق أتمتة أو اختصار أو ADB.</span>
+- [다른 앱에서 미러링 제어](다른-앱에서-미러링-제어) — 인텐트로 미러링을 시작·중지·전환합니다. 자동화 앱, 바로가기 또는 ADB에서 사용할 수 있습니다.

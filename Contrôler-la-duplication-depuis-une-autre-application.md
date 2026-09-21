@@ -1,0 +1,103 @@
+# Contrôler la duplication depuis une autre application
+
+*Autres langues : [English](Control-Mirroring-from-Another-App) | [繁體中文](從其他應用程式控制鏡像) | [Português (Brasil)](Controlar-o-Espelhamento-a-partir-de-Outro-App) | [Español](Controlar-la-Duplicación-desde-Otra-App) | [Deutsch](Spiegelung-aus-einer-anderen-App-steuern) | [Italiano](Controllare-il-mirroring-da-altre-app) | [Türkçe](Yansıtmayı-Başka-Bir-Uygulamadan-Kontrol-Etme) | [العربية](التحكم-في-النسخ-المطابق-من-تطبيق-آخر) | [한국어](다른-앱에서-미러링-제어)*
+
+Depuis la **v1.8.4**, ScreenOnAuto accepte trois intents qui démarrent, arrêtent ou basculent
+la duplication. Tout ce qui peut envoyer un intent — une application d'automatisation, un
+raccourci sur l'écran d'accueil, un script via ADB, votre propre application — peut piloter la
+duplication avec eux, afin qu'elle se lance avec le reste de votre configuration de conduite
+plutôt qu'à la main.
+
+## Les trois actions
+
+| Action | Effet |
+|---|---|
+| `idv.lzn.screenonauto.action.START_MIRROR` | Démarre la duplication. Ne fait rien si elle est déjà en cours. |
+| `idv.lzn.screenonauto.action.STOP_MIRROR` | Arrête la duplication. Ne fait rien si elle n'est pas en cours. |
+| `idv.lzn.screenonauto.action.TOGGLE_MIRROR` | L'arrête si elle tourne, la démarre sinon. |
+
+Répéter une action est toujours sans risque. Un démarrage envoyé à une duplication déjà en
+cours est ignoré au lieu de démonter la session et de la reconstruire : quelque chose qui se
+déclenche à chaque connexion Bluetooth n'interrompra donc pas une duplication déjà établie.
+
+## Dans une application d'automatisation
+
+La plupart des applications d'automatisation présentent les mêmes éléments sous leurs propres
+libellés, généralement une action « envoyer un intent » avec des champs de ce genre :
+
+| Champ | Valeur |
+|---|---|
+| Action | l'une des trois actions ci-dessus |
+| Package | `idv.lzn.screenonauto` |
+| Class | `idv.lzn.screenonauto.MirrorControlActivity` (ou `…MirrorControlReceiver` pour une diffusion) |
+| Target | Activity (ou Broadcast) |
+
+Utilisez Activity sauf raison contraire : les deux sections suivantes expliquent la différence
+et pourquoi on ne peut pas compter sur une diffusion pour *démarrer* la duplication. Dans les
+deux cas, le champ **Class** n'est pas facultatif : laissé vide, la diffusion n'arrive tout
+simplement pas.
+
+Si quelque chose ne fonctionne pas, essayez d'abord la commande ADB correspondante ci-dessous.
+Elle vous dit si le problème vient de l'intent ou de l'application qui l'envoie.
+
+## Démarrer une activité (recommandé)
+
+Envoyez l'action à `idv.lzn.screenonauto/.MirrorControlActivity` en tant qu'**activité** :
+
+```
+adb shell am start -a idv.lzn.screenonauto.action.START_MIRROR \
+  -n idv.lzn.screenonauto/.MirrorControlActivity
+```
+
+Rien de ScreenOnAuto n'apparaît à l'écran, et rien ne subsiste dans les applications récentes.
+Vous pouvez aussi envoyer le démarrage *avant* d'arriver à la voiture : la duplication attend
+et se raccroche d'elle-même dès que l'écran du véhicule est là.
+
+> [!NOTE]
+> Android demande toujours l'autorisation de capture d'écran au démarrage de la duplication.
+> Pour que ce soit vraiment sans intervention, accordez-la une fois à l'avance via ADB — voir
+> [Accorder la permission de duplication via ADB](Accorder-la-permission-de-duplication-via-ADB).
+
+## Envoyer une diffusion
+
+Les mêmes trois actions fonctionnent aussi en **diffusion**, envoyée à
+`idv.lzn.screenonauto/.MirrorControlReceiver` :
+
+```
+adb shell am broadcast -a idv.lzn.screenonauto.action.STOP_MIRROR \
+  -n idv.lzn.screenonauto/.MirrorControlReceiver
+```
+
+Un **arrêt** envoyé ainsi est totalement silencieux : aucune fenêtre, aucun clignotement.
+
+Nommer le composant n'est pas facultatif. Android ne remet plus une diffusion à une
+application si l'expéditeur ne précise pas à quel composant elle est destinée ; une diffusion
+qui ne porte que l'action est donc rejetée et il ne se passe rien du tout, sans la moindre
+erreur nulle part.
+
+> [!WARNING]
+> Un **démarrage** envoyé en diffusion n'est pas fiable, et lorsqu'il échoue, il échoue en
+> silence. Deux choses doivent être autorisées au préalable, et toutes deux sont désactivées
+> par défaut sur de nombreux téléphones :
+>
+> - **Démarrage automatique.** Beaucoup de téléphones embarquent une gestion de l'énergie qui
+>   empêche purement et simplement une application d'être réveillée par une diffusion.
+>   Cherchez un gestionnaire de démarrage automatique dans les réglages de batterie ou du
+>   gestionnaire du téléphone et autorisez-y ScreenOnAuto. Le téléphone peut chercher à vous
+>   en dissuader.
+> - **Affichage par-dessus les autres applications.** Accordez-le à ScreenOnAuto dans les
+>   réglages Android.
+>
+> Si vous n'avez besoin que du démarrage, utilisez l'activité ci-dessus : elle n'exige ni
+> l'un ni l'autre.
+
+## Dépannage
+
+- **Il ne se passe absolument rien** — vérifiez que le composant est bien indiqué. Une
+  diffusion sans lui est rejetée avant même que ScreenOnAuto n'entre en jeu.
+- **L'arrêt fonctionne mais le démarrage ne fait rien** — vous envoyez une diffusion et l'une
+  des deux autorisations de l'avertissement ci-dessus manque. Envoyez plutôt à l'activité.
+- **La boîte de dialogue d'autorisation apparaît à chaque fois** — c'est normal, sauf si vous
+  l'accordez à l'avance avec [ADB](Accorder-la-permission-de-duplication-via-ADB).
+- **Le démarrage ne fait rien alors que la duplication tourne déjà** — normal également, voir
+  ci-dessus.

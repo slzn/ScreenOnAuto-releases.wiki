@@ -17,6 +17,26 @@ Repeating an action is always safe. A start sent to an already-running mirror is
 rather than tearing the session down and building it again, so something that fires on
 every Bluetooth connection will not interrupt a mirror that is already up.
 
+## In an automation app
+
+Most automation apps expose the same pieces under their own labels — typically a
+"send intent" action with fields along these lines:
+
+| Field | Value |
+|---|---|
+| Action | one of the three actions above |
+| Package | `idv.lzn.screenonauto` |
+| Class | `idv.lzn.screenonauto.MirrorControlActivity` (or `…MirrorControlReceiver` for a broadcast) |
+| Target | Activity (or Broadcast) |
+
+Activity is the one to use unless you have a reason not to — the next two sections
+explain the difference, and why a broadcast cannot be relied on to *start* the mirror.
+Either way the **Class** field is not optional: leave it blank and a broadcast will not
+arrive at all.
+
+If something is not working, try the matching ADB command below first. It tells you
+whether the problem is the intent or the app sending it.
+
 ## Starting an activity (recommended)
 
 Send the action to `idv.lzn.screenonauto/.MirrorControlActivity` as an **activity**:
@@ -62,22 +82,6 @@ action is dropped and nothing happens at all, with no error anywhere.
 > - **Display over other apps.** Grant this to ScreenOnAuto in Android's app settings.
 >
 > If you only need start, use the activity above — it needs neither of these.
-
-## In an automation app
-
-Most automation apps expose the same pieces under their own labels — typically a
-"send intent" action with fields along these lines:
-
-| Field | Value |
-|---|---|
-| Action | one of the three actions above |
-| Package | `idv.lzn.screenonauto` |
-| Class | `idv.lzn.screenonauto.MirrorControlActivity` (or `…MirrorControlReceiver` for a broadcast) |
-| Target | Activity (or Broadcast) |
-
-The **Class** field is the component named above — leave it blank and a broadcast will
-not arrive. Try the matching ADB command first if something is not working; it tells you
-whether the problem is the intent or the app sending it.
 
 ## Troubleshooting
 

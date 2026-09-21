@@ -32,3 +32,4 @@
 - [ADB ile Yansıtma İzni Verme](ADB-ile-Yansıtma-İzni-Verme) — Ekran kaydı iznini ADB ile önceden verin; izin penceresi her başlatmada bir daha görünmesin.
 - <span dir="rtl">[منح إذن النسخ المطابق عبر ADB](منح-إذن-النسخ-المطابق-عبر-ADB) — امنح إذن تسجيل الشاشة مسبقًا عبر ADB فلا تظهر نافذة الإذن عند كل بدء للنسخ المطابق.</span>
 - [ADB로 미러링 권한 부여](ADB로-미러링-권한-부여) — 화면 캡처 권한을 미리 부여해, 미러링을 시작할 때마다 대화상자가 나타나지 않게 합니다.
+- [Control Mirroring from Another App](Control-Mirroring-from-Another-App) — Start, stop or toggle the mirror with an intent, from an automation app, a shortcut or ADB.

@@ -8,6 +8,8 @@ Por defecto, Android muestra un diálogo de permiso cada vez que ScreenOnAuto in
 duplicación de pantalla. Puedes conceder por adelantado el permiso de **Captura de
 pantalla (MediaProjection)** vía ADB para que el diálogo no vuelva a aparecer.
 
+También es imprescindible para **Duplicar solo esta app** (Android 15+), que no funciona sin él.
+
 ## Requisitos previos
 
 - [ADB (Android Debug Bridge)](https://developer.android.com/tools/releases/platform-tools) instalado en el ordenador
@@ -47,4 +49,4 @@ adb shell appops set idv.lzn.screenonauto android:project_media default
 - **`error: device unauthorized`** — Busca el diálogo "¿Permitir depuración USB?" en el teléfono y pulsa **Permitir**.
 - **El diálogo sigue apareciendo** — Fuerza el cierre de ScreenOnAuto y vuelve a abrirla. Si persiste, revoca y vuelve a conceder con los comandos de arriba.
 - **Reinstalaste la app (o cambiaste entre los canales Play y sideload)** — desinstalar borra la concesión; vuelve a ejecutar el comando tras reinstalar.
-- **El permiso se pierde al reiniciar** — En algunas ROMs (p. ej. MIUI/HyperOS), las concesiones de `appops` no sobreviven al reinicio. Vuelve a ejecutar el comando tras cada reinicio, o usa ADB por Wi-Fi.
+- **El permiso se pierde al reiniciar** — En algunas ROMs (p. ej. MIUI/HyperOS), las concesiones de `appops` no sobreviven al reinicio. Vuelve a ejecutar el comando tras cada reinicio; ADB por Wi-Fi (depuración inalámbrica) te ahorra conectar el cable cada vez, pero no evita que el permiso se pierda.

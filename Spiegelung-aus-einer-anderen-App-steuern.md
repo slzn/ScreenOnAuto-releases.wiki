@@ -2,6 +2,8 @@
 
 *Andere Sprachen: [English](Control-Mirroring-from-Another-App) | [繁體中文](從其他應用程式控制鏡像) | [Português (Brasil)](Controlar-o-Espelhamento-a-partir-de-Outro-App) | [Español](Controlar-la-Duplicación-desde-Otra-App) | [Français](Contrôler-la-duplication-depuis-une-autre-application) | [Italiano](Controllare-il-mirroring-da-altre-app) | [Türkçe](Yansıtmayı-Başka-Bir-Uygulamadan-Kontrol-Etme) | [العربية](التحكم-في-النسخ-المطابق-من-تطبيق-آخر) | [한국어](다른-앱에서-미러링-제어)*
 
+*🌐 [Webversion dieser Anleitung](https://screenonauto.lzn.idv.tw/docs/de/control-mirroring-from-another-app/)*
+
 Seit **v1.8.4** nimmt ScreenOnAuto drei Intents entgegen, die die Spiegelung starten,
 stoppen oder umschalten. Alles, was einen Intent senden kann – eine Automatisierungs-App,
 eine Verknüpfung auf dem Startbildschirm, ein Skript über ADB, eine eigene App – kann die

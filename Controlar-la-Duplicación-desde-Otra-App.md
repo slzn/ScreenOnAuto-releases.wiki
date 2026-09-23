@@ -2,6 +2,8 @@
 
 *Otros idiomas: [English](Control-Mirroring-from-Another-App) | [繁體中文](從其他應用程式控制鏡像) | [Português (Brasil)](Controlar-o-Espelhamento-a-partir-de-Outro-App) | [Deutsch](Spiegelung-aus-einer-anderen-App-steuern) | [Français](Contrôler-la-duplication-depuis-une-autre-application) | [Italiano](Controllare-il-mirroring-da-altre-app) | [Türkçe](Yansıtmayı-Başka-Bir-Uygulamadan-Kontrol-Etme) | [العربية](التحكم-في-النسخ-المطابق-من-تطبيق-آخر) | [한국어](다른-앱에서-미러링-제어)*
 
+*🌐 [Versión web de esta guía](https://screenonauto.lzn.idv.tw/docs/es/control-mirroring-from-another-app/)*
+
 Desde la **v1.8.4**, ScreenOnAuto acepta tres intents que inician, detienen o alternan la
 duplicación. Cualquier cosa capaz de enviar un intent — una app de automatización, un acceso
 directo en la pantalla de inicio, un script por ADB, una app propia — puede controlar la

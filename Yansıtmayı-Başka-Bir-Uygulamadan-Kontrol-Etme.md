@@ -2,6 +2,8 @@
 
 *Diğer diller: [English](Control-Mirroring-from-Another-App) | [繁體中文](從其他應用程式控制鏡像) | [Português (Brasil)](Controlar-o-Espelhamento-a-partir-de-Outro-App) | [Español](Controlar-la-Duplicación-desde-Otra-App) | [Deutsch](Spiegelung-aus-einer-anderen-App-steuern) | [Français](Contrôler-la-duplication-depuis-une-autre-application) | [Italiano](Controllare-il-mirroring-da-altre-app) | [العربية](التحكم-في-النسخ-المطابق-من-تطبيق-آخر) | [한국어](다른-앱에서-미러링-제어)*
 
+*🌐 [Bu kılavuzun web sürümü](https://screenonauto.lzn.idv.tw/docs/tr/control-mirroring-from-another-app/)*
+
 **v1.8.4** sürümünden itibaren ScreenOnAuto, yansıtmayı başlatan, durduran veya açıp kapatan
 üç intent kabul ediyor. Intent gönderebilen her şey — bir otomasyon uygulaması, ana ekran
 kısayolu, ADB üzerinden bir betik, kendi yazdığınız bir uygulama — yansıtmayı bunlarla

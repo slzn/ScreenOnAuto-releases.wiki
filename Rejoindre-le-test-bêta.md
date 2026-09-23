@@ -52,8 +52,16 @@ Installez ScreenOnAuto via la liste de testeurs bêta de Google Play — **oblig
 
 ## Quitter le test
 
-Pour libérer votre place, ouvrez le formulaire de **départ** **connecté avec le compte à
-retirer** et envoyez :
+Une fois ScreenOnAuto installé, libérez votre place pour la personne suivante : les
+places sont limitées, et la libérer tôt permet à quelqu'un en attente d'obtenir l'app
+plus vite.
+
+**Quitter le test n'affecte pas l'app déjà installée sur votre téléphone** — elle
+continue de fonctionner normalement. Vous cessez simplement de recevoir les mises à
+jour via Play ; quand vous voudrez une version plus récente, réinscrivez-vous avec le
+formulaire ci-dessus.
+
+Ouvrez le formulaire de **départ** **connecté avec le compte à retirer** et envoyez :
 
 🔴 **[Quitter le test](https://docs.google.com/forms/d/1uWwF1mXaarqYUXW--IyFT58j4vf4LXv-EFVRvtL8Us4/viewform)**
 ## Remarques

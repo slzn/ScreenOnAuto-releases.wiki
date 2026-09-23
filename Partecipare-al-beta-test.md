@@ -50,8 +50,14 @@ Installa ScreenOnAuto tramite la lista di tester beta di Google Play — **obbli
 
 ## Lasciare il test
 
-Per liberare il tuo posto, apri il modulo di **uscita** **con l'account da rimuovere** e
-invia:
+Una volta installato ScreenOnAuto, libera il tuo posto per il prossimo in coda: i
+posti sono limitati e liberarlo presto fa arrivare l'app prima a chi è in attesa.
+
+**Uscire non influisce sull'app già installata sul telefono**: continua a funzionare
+normalmente. Semplicemente non ricevi più aggiornamenti tramite Play; quando vuoi una
+versione più recente, iscriviti di nuovo con il modulo qui sopra.
+
+Apri il modulo di **uscita** **con l'account da rimuovere** e invia:
 
 🔴 **[Lascia il test](https://docs.google.com/forms/d/16LVH94NYk9-dhwmUwdddmhO5K4EeXkyhcd7okgu0wX0/viewform)**
 ## Note

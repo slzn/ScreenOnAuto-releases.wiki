@@ -51,8 +51,16 @@ ScreenOnAuto'yu Google Play beta test kullanıcısı listesi üzerinden yükleyi
 
 ## Testten Ayrılma
 
-Yerinizi bir başkasına bırakmak için **Ayrılma** formunu **kaldırmak istediğiniz
-hesapla oturum açmış olarak** açın ve gönderin:
+ScreenOnAuto'yu yükledikten sonra lütfen yerinizi sıradaki kişiye bırakın — yerler
+sınırlıdır ve erken bırakmanız bekleyen birinin uygulamaya daha çabuk kavuşmasını
+sağlar.
+
+**Ayrılmak telefonunuzdaki kurulu uygulamayı etkilemez**; normal şekilde çalışmaya
+devam eder. Yalnızca Play üzerinden güncelleme almazsınız; daha yeni bir sürüm
+istediğinizde yukarıdaki formla yeniden kaydolmanız yeterlidir.
+
+**Ayrılma** formunu **kaldırmak istediğiniz hesapla oturum açmış olarak** açın ve
+gönderin:
 
 🔴 **[Testten ayrıl](https://docs.google.com/forms/d/1CaLlyfOFeduNU22GN9rufE4R-NlEEx3KExDPOvjawZ0/viewform)**
 ## Notlar

@@ -40,5 +40,5 @@
 - [Contrôler la duplication depuis une autre application](Contrôler-la-duplication-depuis-une-autre-application) — Démarrez, arrêtez ou basculez la duplication avec un intent, depuis une application d'automatisation, un raccourci ou ADB.
 - [Controllare il mirroring da altre app](Controllare-il-mirroring-da-altre-app) — Avvia, ferma o commuta il mirroring con un intent, da un'app di automazione, una scorciatoia o ADB.
 - [Yansıtmayı Başka Bir Uygulamadan Kontrol Etme](Yansıtmayı-Başka-Bir-Uygulamadan-Kontrol-Etme) — Yansıtmayı bir intent ile başlatın, durdurun veya değiştirin — otomasyon uygulamasından, kısayoldan veya ADB'den.
-- <span dir="rtl">[التحكم في النسخ المطابق من تطبيق آخر](التحكم-في-النسخ-المطابق-من-تطبيق-آخر) — ابدأ النسخ المطابق أو أوقفه أو بدّل حالته بنية واحدة، من تطبيق أتمتة أو اختصار أو ADB.</span>
+- <span dir="rtl">[التحكم في النسخ المطابق من تطبيق آخر](التحكم-في-النسخ-المطابق-من-تطبيق-آخر) — ابدأ النسخ المطابق أو أوقفه أو بدّل حالته عبر Intent، من تطبيق أتمتة أو اختصار أو ADB.</span>
 - [다른 앱에서 미러링 제어](다른-앱에서-미러링-제어) — 인텐트로 미러링을 시작·중지·전환합니다. 자동화 앱, 바로가기 또는 ADB에서 사용할 수 있습니다.

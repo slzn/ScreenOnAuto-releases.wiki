@@ -1,6 +1,6 @@
 # Beta Testine Katılın
 
-*Diğer diller: [English](Join-the-Beta-Test) | [繁體中文](加入-Beta-測試) | [Português (Brasil)](Participar-do-Teste-Beta) | [Español](Unirse-a-la-Beta) | [Deutsch](Beta-Test-beitreten) | [Français](Rejoindre-le-test-bêta) | [Italiano](Partecipare-al-beta-test) | [العربية](الانضمام-إلى-الاختبار-التجريبي) | [한국어](베타-테스트-참여)*
+*Diğer diller: [English](Join-the-Beta-Test) | [繁體中文](加入-Beta-測試) | [Português (Brasil)](Participar-do-Teste-Beta) | [Español](Unirse-a-la-Beta) | [Deutsch](Beta-Test-beitreten) | [Français](Rejoindre-le-test-bêta) | [Italiano](Partecipare-al-beta-test) | [العربية](الانضمام-إلى-الاختبار-التجريبي) | [한국어](베타-테스트-참여) | [Русский](Участие-в-бета-тестировании)*
 
 *🌐 [Bu kılavuzun web sürümü](https://screenonauto.lzn.idv.tw/docs/tr/join-the-beta-test/)*
 

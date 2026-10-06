@@ -12,6 +12,7 @@
 - [Beta Testine Katılın](Beta-Testine-Katılın) — Play Store dahilî test kanalı üzerinden kurulum (Android 14+ için zorunlu); yarım saatte bir kayıt ve adımlar.
 - <span dir="rtl">[الانضمام إلى الاختبار التجريبي](الانضمام-إلى-الاختبار-التجريبي) — التثبيت عبر قناة الاختبار الداخلي في متجر Play (إلزامي على Android 14+)؛ التسجيل كل نصف ساعة والخطوات.</span>
 - [베타 테스트 참여](베타-테스트-참여) — Play 스토어 내부 테스트 트랙으로 설치(Android 14 이상에서는 필수); 30분마다 진행되는 신청과 단계.
+- [Участие в бета-тестировании](Участие-в-бета-тестировании) — Установка через канал внутреннего тестирования Play Маркета (обязательно на Android 14+); запись каждые полчаса и пошаговая инструкция.
 - [How to Use](How-to-Use) — Starting the mirror once the phone is connected: the two mirror entries and their differences, the start-up flow step by step, and troubleshooting.
 - [如何使用](如何使用) — 手機連上車機後如何啟動鏡像：兩個鏡像入口與差異、逐步啟動流程，以及疑難排解。
 - [Como Usar](Como-Usar) — Como iniciar o espelhamento com o celular conectado: as duas entradas e suas diferenças, o fluxo de início passo a passo e a solução de problemas.
@@ -22,6 +23,7 @@
 - [Nasıl Kullanılır](Nasıl-Kullanılır) — Telefon bağlıyken yansıtmayı başlatma: iki yansıtma girişi ve farkları, adım adım başlatma akışı ve sorun giderme.
 - <span dir="rtl">[طريقة الاستخدام](طريقة-الاستخدام) — بدء النسخ المطابق بعد اتصال الهاتف: الإدخالان والفروق بينهما، وخطوات البدء واحدة واحدة، واستكشاف الأخطاء.</span>
 - [사용 방법](사용-방법) — 휴대전화를 연결한 뒤 미러링 시작하기: 두 미러링 항목의 차이, 단계별 시작 절차와 문제 해결.
+- [Как пользоваться](Как-пользоваться) — Запуск дублирования после подключения телефона: два пункта дублирования и их отличия, пошаговый запуск и устранение неполадок.
 - [Grant Mirror Permission via ADB](Grant-Mirror-Permission-via-ADB) — Pre-grant screen capture permission so the dialog does not appear each time you start mirroring.
 - [使用 ADB 授予鏡像權限](使用-ADB-授予鏡像權限) — 透過 ADB 預先授予螢幕擷取權限，讓鏡像啟動時不再顯示對話框。
 - [Conceder Permissão de Espelhamento via ADB](Conceder-Permissão-de-Espelhamento-via-ADB) — Conceda a permissão de captura de tela via ADB para o diálogo não aparecer a cada início.
@@ -32,6 +34,7 @@
 - [ADB ile Yansıtma İzni Verme](ADB-ile-Yansıtma-İzni-Verme) — Ekran kaydı iznini ADB ile önceden verin; izin penceresi her başlatmada bir daha görünmesin.
 - <span dir="rtl">[منح إذن النسخ المطابق عبر ADB](منح-إذن-النسخ-المطابق-عبر-ADB) — امنح إذن تسجيل الشاشة مسبقًا عبر ADB فلا تظهر نافذة الإذن عند كل بدء للنسخ المطابق.</span>
 - [ADB로 미러링 권한 부여](ADB로-미러링-권한-부여) — 화면 캡처 권한을 미리 부여해, 미러링을 시작할 때마다 대화상자가 나타나지 않게 합니다.
+- [Выдача разрешения на дублирование через ADB](Выдача-разрешения-на-дублирование-через-ADB) — Выдайте разрешение на захват экрана заранее, чтобы окно не появлялось при каждом запуске дублирования.
 - [Control Mirroring from Another App](Control-Mirroring-from-Another-App) — Start, stop or toggle the mirror with an intent, from an automation app, a shortcut or ADB.
 - [從其他應用程式控制鏡像](從其他應用程式控制鏡像) — 以 Intent 啟動、停止或切換鏡像 —— 可來自自動化應用程式、捷徑或 ADB。
 - [Controlar o Espelhamento a partir de Outro App](Controlar-o-Espelhamento-a-partir-de-Outro-App) — Inicie, pare ou alterne o espelhamento com um intent, de um app de automação, um atalho ou ADB.
@@ -42,3 +45,4 @@
 - [Yansıtmayı Başka Bir Uygulamadan Kontrol Etme](Yansıtmayı-Başka-Bir-Uygulamadan-Kontrol-Etme) — Yansıtmayı bir intent ile başlatın, durdurun veya değiştirin — otomasyon uygulamasından, kısayoldan veya ADB'den.
 - <span dir="rtl">[التحكم في النسخ المطابق من تطبيق آخر](التحكم-في-النسخ-المطابق-من-تطبيق-آخر) — ابدأ النسخ المطابق أو أوقفه أو بدّل حالته عبر Intent، من تطبيق أتمتة أو اختصار أو ADB.</span>
 - [다른 앱에서 미러링 제어](다른-앱에서-미러링-제어) — 인텐트로 미러링을 시작·중지·전환합니다. 자동화 앱, 바로가기 또는 ADB에서 사용할 수 있습니다.
+- [Управление дублированием из другого приложения](Управление-дублированием-из-другого-приложения) — Запуск, остановка или переключение дублирования через Intent — из приложения автоматизации, ярлыка или ADB.

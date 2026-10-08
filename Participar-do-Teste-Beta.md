@@ -25,7 +25,7 @@ Instale o ScreenOnAuto pela lista de testadores beta do Google Play — **obriga
 
    🟢 **[Abrir a página de inscrição](https://screenonauto.lzn.idv.tw/join/?lang=pt-BR)**
 2. Toque em **Quero participar desta rodada**. A página faz a contagem regressiva até a sua janela de instalação — mantenha-a aberta; os botões de instalação aparecem nela automaticamente.
-3. Quando a sua janela abrir, toque primeiro em **Virar testador**, depois em **Abrir na Play Store**, e instale o **ScreenOnAuto** normalmente. Se a Play Store ainda não mostrar o app, feche a Play Store e toque no link de novo — ele costuma aparecer depois de algumas tentativas.
+3. Quando a sua janela abrir, toque em **Virar testador** e aceite o convite — a página passa a mostrar um link de download: toque nele e instale o **ScreenOnAuto** normalmente. Se a Play Store ainda não mostrar o app, feche a Play Store e toque no link de novo — ele costuma aparecer depois de algumas tentativas. Ainda nada? Nos últimos 5 minutos da sua janela, toque em **Estender até …** na página de inscrição para manter a janela aberta por mais uma rodada (dá para fazer isso a cada rodada).
 4. **Depois de instalar**, abra **Android Auto → Personalizar tela de início** e confirme que as **duas** entradas do ScreenOnAuto aparecem (tela cheia e Legacy). Uma terceira entrada, **Media Controller**, só aparece em versões antigas do Android Auto — nas mais recentes ela não aparece por design, e isso é normal. Veja [Verificar no Android Auto](https://github.com/slzn/ScreenOnAuto-releases/blob/main/.github/README.pt-BR.md#verificar-no-android-auto) para a lista completa e o que fazer se faltar alguma das duas.
 5. Tudo pronto — veja **[Como Usar](Como-Usar)** para iniciar o espelhamento no carro.
 

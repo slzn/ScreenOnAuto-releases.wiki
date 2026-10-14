@@ -25,9 +25,17 @@ Instale o ScreenOnAuto pela lista de testadores beta do Google Play — **obriga
 
    🟢 **[Abrir a página de inscrição](https://screenonauto.lzn.idv.tw/join/?lang=pt-BR)**
 2. Toque em **Quero participar desta rodada**. A página faz a contagem regressiva até a sua janela de instalação — mantenha-a aberta; os botões de instalação aparecem nela automaticamente.
-3. Quando a sua janela abrir, toque em **Virar testador** e aceite o convite — a página passa a mostrar um link de download: toque nele e instale o **ScreenOnAuto** normalmente. Se a Play Store ainda não mostrar o app, feche a Play Store e toque no link de novo — ele costuma aparecer depois de algumas tentativas. Se ainda assim não aparecer, a Play Store pode levar de 5 a 10 minutos para liberar: espere alguns minutos (dentro da sua janela) e tente de novo. Ainda nada? Nos últimos 5 minutos da sua janela, toque em **Estender até …** na página de inscrição para manter a janela aberta por mais uma rodada (dá para fazer isso a cada rodada).
+3. Quando a sua janela abrir, toque em **Virar testador** e aceite o convite. A página passa a mostrar um link de download: toque nele e instale o **ScreenOnAuto** normalmente. Se a Play Store não mostrar o app, veja **Se a Play Store não mostrar o app** abaixo.
 4. **Depois de instalar**, abra **Android Auto → Personalizar tela de início** e confirme que as **duas** entradas do ScreenOnAuto aparecem (tela cheia e Legacy). Uma terceira entrada, **Media Controller**, só aparece em versões antigas do Android Auto — nas mais recentes ela não aparece por design, e isso é normal. Veja [Verificar no Android Auto](https://github.com/slzn/ScreenOnAuto-releases/blob/main/.github/README.pt-BR.md#verificar-no-android-auto) para a lista completa e o que fazer se faltar alguma das duas.
 5. Tudo pronto — veja **[Como Usar](Como-Usar)** para iniciar o espelhamento no carro.
+
+### Se a Play Store não mostrar o app
+
+1. Feche a Play Store e toque no link de download de novo — o app costuma aparecer depois de algumas tentativas.
+2. Ainda nada? A Play Store pode levar de 5 a 10 minutos para liberar. Espere alguns minutos (dentro da sua janela) e tente de novo.
+3. Continua sem aparecer? Nos últimos 5 minutos da sua janela, toque em **Estender até …** na página de inscrição para manter a sua janela aberta por mais uma rodada. Dá para estender a cada rodada.
+
+Depois de instalar, continue no passo 4 acima.
 
 ## Bom saber
 

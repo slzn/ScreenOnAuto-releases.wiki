@@ -25,9 +25,17 @@ Install ScreenOnAuto through the Google Play beta-tester list — **required on 
 
    🟢 **[Open the sign-up page](https://screenonauto.lzn.idv.tw/join/?lang=en)**
 2. Tap **Sign me up for this round**. The page counts down to your install window — keep it open; the install buttons appear there automatically.
-3. When your window opens, tap **Become a tester** and accept the invitation — the page then shows a download link: tap it and install **ScreenOnAuto** as usual. If the Play Store doesn't show the app yet, close the Play Store and tap the link again — it usually appears after a few tries. If it still doesn't, the Play Store can take 5–10 minutes to catch up: wait a few minutes (within your window) and try again. Still not there? In the last 5 minutes of your window, tap **Extend to …** on the sign-up page to keep your window open for another round (you can do this every round).
+3. When your window opens, tap **Become a tester** and accept the invitation. The page then shows a download link: tap it and install **ScreenOnAuto** as usual. If the Play Store doesn't show the app, see **If the Play Store Doesn't Show the App** below.
 4. **After installing**, open **Android Auto → Customize Launcher** and confirm you see the **two** ScreenOnAuto entries (full-screen and Legacy). A third entry, **Media Controller**, appears only on older Android Auto versions — on newer ones it is absent by design, and that is fine. See [Verify in Android Auto](https://github.com/slzn/ScreenOnAuto-releases#verify-in-android-auto) for the full list and what to do if one of the two is missing.
 5. You're all set — see **[How to Use](How-to-Use)** for starting the mirror in the car.
+
+### If the Play Store Doesn't Show the App
+
+1. Close the Play Store and tap the download link again — the app usually appears after a few tries.
+2. Still missing? The Play Store can take 5–10 minutes to catch up. Wait a few minutes (within your window) and try again.
+3. Still not there? In the last 5 minutes of your window, tap **Extend to …** on the sign-up page to keep your window open for another round. You can extend every round.
+
+Once it's installed, continue with step 4 above.
 
 ## Good to Know
 

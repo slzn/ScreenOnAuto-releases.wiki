@@ -25,9 +25,17 @@ Instala ScreenOnAuto mediante la lista de probadores beta de Google Play — **o
 
    🟢 **[Abrir la página de inscripción](https://screenonauto.lzn.idv.tw/join/?lang=es)**
 2. Pulsa **Inscribirme en esta ronda**. La página hace una cuenta atrás hasta tu ventana de instalación; déjala abierta, los botones de instalación aparecerán en ella automáticamente.
-3. Cuando se abra tu ventana, pulsa **Hacerme tester** y acepta la invitación; la página mostrará entonces un enlace de descarga: púlsalo e instala **ScreenOnAuto** como de costumbre. Si Play Store aún no muestra la app, ciérrala y vuelve a pulsar el enlace; suele aparecer tras unos cuantos intentos. Si aun así no aparece, Play Store puede tardar de 5 a 10 minutos en activarte: espera unos minutos (dentro de tu ventana) y vuelve a intentarlo. ¿Sigue sin aparecer? En los últimos 5 minutos de tu ventana, pulsa **Ampliar hasta las …** en la página de inscripción para mantener tu ventana abierta una ronda más (puedes hacerlo en cada ronda).
+3. Cuando se abra tu ventana, pulsa **Hacerme tester** y acepta la invitación. La página mostrará entonces un enlace de descarga: púlsalo e instala **ScreenOnAuto** como de costumbre. Si Play Store no muestra la app, consulta **Si Play Store no muestra la app** más abajo.
 4. **Tras instalar**, abre **Android Auto → Personalizar menú de aplicaciones** y confirma que aparecen las **dos** entradas de ScreenOnAuto (pantalla completa y Legacy). Una tercera entrada, **Media Controller**, solo aparece en versiones antiguas de Android Auto; en las recientes no aparece por diseño, y eso es normal. Consulta [Verificar en Android Auto](https://github.com/slzn/ScreenOnAuto-releases/blob/main/.github/README.es.md#verificar-en-android-auto) para la lista completa y qué hacer si falta alguna de las dos.
 5. Todo listo — consulta **[Cómo Usar](Cómo-Usar)** para iniciar la duplicación en el coche.
+
+### Si Play Store no muestra la app
+
+1. Cierra Play Store y vuelve a pulsar el enlace de descarga; la app suele aparecer tras unos cuantos intentos.
+2. ¿Sigue sin aparecer? Play Store puede tardar de 5 a 10 minutos en activarte. Espera unos minutos (dentro de tu ventana) y vuelve a intentarlo.
+3. ¿Todavía nada? En los últimos 5 minutos de tu ventana, pulsa **Ampliar hasta las …** en la página de inscripción para mantener tu ventana abierta una ronda más. Puedes ampliarla en cada ronda.
+
+Una vez instalada, sigue con el paso 4 de arriba.
 
 ## Bueno saber
 

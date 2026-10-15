@@ -15,6 +15,7 @@
 - [Установка через программу тестирования Google Play](Установка-через-программу-тестирования-Google-Play) — Установка через канал внутреннего тестирования Play Маркета (обязательно на Android 14+); запись каждые полчаса и пошаговая инструкция.
 - [Cài đặt qua chương trình thử nghiệm Google Play](Cài-đặt-qua-chương-trình-thử-nghiệm-Google-Play) — Cài qua kênh thử nghiệm nội bộ của Cửa hàng Play (bắt buộc trên Android 14+); đăng ký mỗi nửa giờ và các bước thực hiện.
 - [Instal melalui Program Pengujian Google Play](Instal-melalui-Program-Pengujian-Google-Play) — Instal lewat jalur pengujian internal Play Store (wajib di Android 14+); pendaftaran setiap setengah jam dan langkah-langkahnya.
+- [Google Play テストプログラムでインストール](Google-Play-テストプログラムでインストール) — Play ストアの内部テストトラックからインストール（Android 14 以上では必須）。30 分ごとの登録と手順。
 - [How to Use](How-to-Use) — Starting the mirror once the phone is connected: the two mirror entries and their differences, the start-up flow step by step, and troubleshooting.
 - [如何使用](如何使用) — 手機連上車機後如何啟動鏡像：兩個鏡像入口與差異、逐步啟動流程，以及疑難排解。
 - [Como Usar](Como-Usar) — Como iniciar o espelhamento com o celular conectado: as duas entradas e suas diferenças, o fluxo de início passo a passo e a solução de problemas.
@@ -28,6 +29,7 @@
 - [Как пользоваться](Как-пользоваться) — Запуск дублирования после подключения телефона: два пункта дублирования и их отличия, пошаговый запуск и устранение неполадок.
 - [Cách sử dụng](Cách-sử-dụng) — Bắt đầu phản chiếu khi điện thoại đã kết nối: hai mục phản chiếu và sự khác nhau, quy trình khởi động từng bước và cách khắc phục sự cố.
 - [Cara Menggunakan](Cara-Menggunakan) — Memulai pencerminan setelah ponsel tersambung: dua entri pencerminan dan perbedaannya, alur memulai langkah demi langkah, serta pemecahan masalah.
+- [使い方](使い方) — スマホ接続後にミラーリングを始める方法：2 つのミラーリング項目とその違い、開始の流れ、トラブルシューティング。
 - [Grant Mirror Permission via ADB](Grant-Mirror-Permission-via-ADB) — Pre-grant screen capture permission so the dialog does not appear each time you start mirroring.
 - [使用 ADB 授予鏡像權限](使用-ADB-授予鏡像權限) — 透過 ADB 預先授予螢幕擷取權限，讓鏡像啟動時不再顯示對話框。
 - [Conceder Permissão de Espelhamento via ADB](Conceder-Permissão-de-Espelhamento-via-ADB) — Conceda a permissão de captura de tela via ADB para o diálogo não aparecer a cada início.
@@ -41,6 +43,7 @@
 - [Выдача разрешения на дублирование через ADB](Выдача-разрешения-на-дублирование-через-ADB) — Выдайте разрешение на захват экрана заранее, чтобы окно не появлялось при каждом запуске дублирования.
 - [Cấp quyền phản chiếu qua ADB](Cấp-quyền-phản-chiếu-qua-ADB) — Cấp trước quyền ghi màn hình để hộp thoại không xuất hiện mỗi khi bắt đầu phản chiếu.
 - [Berikan Izin Pencerminan melalui ADB](Berikan-Izin-Pencerminan-melalui-ADB) — Berikan izin perekaman layar lebih dulu agar dialog tidak muncul setiap kali pencerminan dimulai.
+- [ADB でミラーリング権限を付与](ADB-でミラーリング権限を付与) — 画面キャプチャの権限を事前に付与し、ミラーリングを始めるたびにダイアログが出ないようにします。
 - [Control Mirroring from Another App](Control-Mirroring-from-Another-App) — Start, stop or toggle the mirror with an intent, from an automation app, a shortcut or ADB.
 - [從其他應用程式控制鏡像](從其他應用程式控制鏡像) — 以 Intent 啟動、停止或切換鏡像 —— 可來自自動化應用程式、捷徑或 ADB。
 - [Controlar o Espelhamento a partir de Outro App](Controlar-o-Espelhamento-a-partir-de-Outro-App) — Inicie, pare ou alterne o espelhamento com um intent, de um app de automação, um atalho ou ADB.
@@ -54,3 +57,4 @@
 - [Управление дублированием из другого приложения](Управление-дублированием-из-другого-приложения) — Запуск, остановка или переключение дублирования через Intent — из приложения автоматизации, ярлыка или ADB.
 - [Điều khiển phản chiếu từ ứng dụng khác](Điều-khiển-phản-chiếu-từ-ứng-dụng-khác) — Bắt đầu, dừng hoặc bật/tắt phản chiếu bằng một intent, từ ứng dụng tự động hóa, lối tắt hoặc ADB.
 - [Kontrol Pencerminan dari Aplikasi Lain](Kontrol-Pencerminan-dari-Aplikasi-Lain) — Mulai, hentikan, atau alihkan pencerminan dengan intent, dari aplikasi otomatisasi, pintasan, atau ADB.
+- [他のアプリからミラーリングを操作](他のアプリからミラーリングを操作) — インテントでミラーリングを開始・停止・切り替え。自動化アプリ、ショートカット、ADB から使えます。

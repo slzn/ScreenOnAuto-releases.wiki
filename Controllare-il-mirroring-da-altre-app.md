@@ -1,6 +1,6 @@
 # Controllare il mirroring da altre app
 
-*Altre lingue: [English](Control-Mirroring-from-Another-App) | [繁體中文](從其他應用程式控制鏡像) | [Português (Brasil)](Controlar-o-Espelhamento-a-partir-de-Outro-App) | [Español](Controlar-la-Duplicación-desde-Otra-App) | [Deutsch](Spiegelung-aus-einer-anderen-App-steuern) | [Français](Contrôler-la-duplication-depuis-une-autre-application) | [Türkçe](Yansıtmayı-Başka-Bir-Uygulamadan-Kontrol-Etme) | [العربية](التحكم-في-النسخ-المطابق-من-تطبيق-آخر) | [한국어](다른-앱에서-미러링-제어) | [Русский](Управление-дублированием-из-другого-приложения) | [Tiếng Việt](Điều-khiển-phản-chiếu-từ-ứng-dụng-khác)*
+*Altre lingue: [English](Control-Mirroring-from-Another-App) | [繁體中文](從其他應用程式控制鏡像) | [Português (Brasil)](Controlar-o-Espelhamento-a-partir-de-Outro-App) | [Español](Controlar-la-Duplicación-desde-Otra-App) | [Deutsch](Spiegelung-aus-einer-anderen-App-steuern) | [Français](Contrôler-la-duplication-depuis-une-autre-application) | [Türkçe](Yansıtmayı-Başka-Bir-Uygulamadan-Kontrol-Etme) | [العربية](التحكم-في-النسخ-المطابق-من-تطبيق-آخر) | [한국어](다른-앱에서-미러링-제어) | [Русский](Управление-дублированием-из-другого-приложения) | [Tiếng Việt](Điều-khiển-phản-chiếu-từ-ứng-dụng-khác) | [Bahasa Indonesia](Kontrol-Pencerminan-dari-Aplikasi-Lain)*
 
 *🌐 [Versione web di questa guida](https://screenonauto.lzn.idv.tw/docs/it/control-mirroring-from-another-app/)*
 

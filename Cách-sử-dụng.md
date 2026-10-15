@@ -1,6 +1,6 @@
 # Cách sử dụng
 
-*Ngôn ngữ khác: [English](How-to-Use) | [繁體中文](如何使用) | [Português (Brasil)](Como-Usar) | [Español](Cómo-Usar) | [Deutsch](Verwendung) | [Français](Comment-utiliser) | [Italiano](Come-si-usa) | [Türkçe](Nasıl-Kullanılır) | [العربية](طريقة-الاستخدام) | [한국어](사용-방법) | [Русский](Как-пользоваться)*
+*Ngôn ngữ khác: [English](How-to-Use) | [繁體中文](如何使用) | [Português (Brasil)](Como-Usar) | [Español](Cómo-Usar) | [Deutsch](Verwendung) | [Français](Comment-utiliser) | [Italiano](Come-si-usa) | [Türkçe](Nasıl-Kullanılır) | [العربية](طريقة-الاستخدام) | [한국어](사용-방법) | [Русский](Как-пользоваться) | [Bahasa Indonesia](Cara-Menggunakan)*
 
 *🌐 [Phiên bản web của hướng dẫn này](https://screenonauto.lzn.idv.tw/docs/vi/how-to-use/)*
 

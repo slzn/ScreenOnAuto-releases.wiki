@@ -1,6 +1,6 @@
 # Instalar pelo programa de testes do Google Play
 
-*Outros idiomas: [English](Install-via-the-Google-Play-Testing-Program) | [繁體中文](透過-Google-Play-測試計畫安裝) | [Español](Instalar-mediante-el-programa-de-pruebas-de-Google-Play) | [Deutsch](Über-das-Google-Play-Testprogramm-installieren) | [Français](Installer-via-le-programme-de-test-Google-Play) | [Italiano](Installare-tramite-il-programma-di-test-di-Google-Play) | [Türkçe](Google-Play-Test-Programı-Üzerinden-Yükleme) | [العربية](التثبيت-عبر-برنامج-اختبار-Google-Play) | [한국어](Google-Play-테스트-프로그램으로-설치) | [Русский](Установка-через-программу-тестирования-Google-Play) | [Tiếng Việt](Cài-đặt-qua-chương-trình-thử-nghiệm-Google-Play)*
+*Outros idiomas: [English](Install-via-the-Google-Play-Testing-Program) | [繁體中文](透過-Google-Play-測試計畫安裝) | [Español](Instalar-mediante-el-programa-de-pruebas-de-Google-Play) | [Deutsch](Über-das-Google-Play-Testprogramm-installieren) | [Français](Installer-via-le-programme-de-test-Google-Play) | [Italiano](Installare-tramite-il-programma-di-test-di-Google-Play) | [Türkçe](Google-Play-Test-Programı-Üzerinden-Yükleme) | [العربية](التثبيت-عبر-برنامج-اختبار-Google-Play) | [한국어](Google-Play-테스트-프로그램으로-설치) | [Русский](Установка-через-программу-тестирования-Google-Play) | [Tiếng Việt](Cài-đặt-qua-chương-trình-thử-nghiệm-Google-Play) | [Bahasa Indonesia](Instal-melalui-Program-Pengujian-Google-Play)*
 
 *🌐 [Versão web deste guia](https://screenonauto.lzn.idv.tw/docs/pt-BR/join-the-beta-test/)*
 

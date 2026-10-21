@@ -57,7 +57,7 @@ attivo, aprire l'altra voce lo mostra subito senza richiedere di nuovo l'autoriz
 
    <img src="images/how-to-use/capture-dialog.jpg" width="360" alt="Finestra di autorizzazione alla cattura dello schermo sul telefono">
 
-   Se il telefono era in standby, lo schermo si accende da solo. Se è bloccato con PIN, sequenza o impronta, sbloccalo prima: la finestra compare subito dopo.
+   Se il telefono era in standby, lo schermo si accende da solo. Se è bloccato con PIN, sequenza o impronta, sbloccalo prima: la finestra compare subito dopo (se hai concesso il permesso in anticipo con ADB, il mirroring parte direttamente).
 
 4. Lo schermo del telefono compare sull'unità:
 
@@ -129,7 +129,7 @@ possono risolverlo:
 
 #### Google Maps di Android Auto diventa nero durante il mirroring
 
-Da Android 15 in poi, mentre un'app cattura lo schermo (come deve fare ogni app di mirroring), Android nasconde le app che considera sensibili, e Google Maps può finire in quell'elenco. La mappa di Android Auto resta quindi nera finché il mirroring non si ferma, e lo stesso succede con altre app di mirroring e di mappe. Per risolvere, attiva **Impostazioni → Opzioni sviluppatore → Disattiva protezioni condivisione schermo**. Se le Opzioni sviluppatore non compaiono, cerca **Numero build** nelle Impostazioni e toccalo 7 volte. Così Android smette anche di nascondere le notifiche con codici monouso mentre condividi lo schermo; se per te è importante, lascia l'opzione disattivata.
+Da Android 15 in poi, mentre un'app cattura lo schermo (come deve fare ogni app di mirroring), Android nasconde le app che considera sensibili, e Google Maps può finire in quell'elenco. La mappa di Android Auto resta quindi nera finché il mirroring non si ferma, e lo stesso succede con altre app di mirroring e di mappe. Per risolvere, attiva **Impostazioni → Opzioni sviluppatore → Disattiva protezioni condivisione schermo**. Se le Opzioni sviluppatore non compaiono, cerca **Numero build** nelle Impostazioni e toccalo 7 volte. Così Android smette anche di nascondere le notifiche con codici monouso mentre condividi lo schermo; se per te è importante, lascia l'opzione disattivata. Dopo averla attivata, interrompi il mirroring e riavvialo: l'impostazione ha effetto solo all'avvio del mirroring.
 
 #### La barra di navigazione di Android Auto resta visibile
 

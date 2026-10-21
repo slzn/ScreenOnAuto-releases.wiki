@@ -58,7 +58,7 @@ redemander de permission.
 
    <img src="images/how-to-use/capture-dialog.jpg" width="360" alt="Boîte de dialogue de capture d'écran sur le téléphone">
 
-   Si le téléphone était en veille, l'écran s'allume tout seul. S'il est verrouillé par un code, un schéma ou une empreinte, déverrouillez-le d'abord ; la boîte de dialogue apparaît ensuite.
+   Si le téléphone était en veille, l'écran s'allume tout seul. S'il est verrouillé par un code, un schéma ou une empreinte, déverrouillez-le d'abord ; la boîte de dialogue apparaît ensuite (si vous avez accordé l'autorisation à l'avance via ADB, la duplication démarre directement).
 
 4. L'écran de votre téléphone apparaît sur l'unité :
 
@@ -131,7 +131,7 @@ peuvent corriger cela :
 
 #### Google Maps dans Android Auto devient noir pendant la duplication
 
-Sur Android 15 et versions ultérieures, tant qu'une app capture l'écran (ce que toute app de duplication doit faire), Android masque les apps qu'il juge sensibles, et Google Maps peut figurer dans cette liste. La carte d'Android Auto reste alors noire jusqu'à l'arrêt de la duplication, et il en va de même avec d'autres apps de duplication ou de cartographie. Pour corriger cela, activez **Paramètres → Options pour les développeurs → Désactiver les protections lors du partage d'écran**. Si les Options pour les développeurs n'apparaissent pas, recherchez **Numéro de build** dans les Paramètres et touchez-le 7 fois. Android cesse alors aussi de masquer les notifications contenant des codes à usage unique pendant le partage d'écran ; si cela compte pour vous, laissez l'option désactivée.
+Sur Android 15 et versions ultérieures, tant qu'une app capture l'écran (ce que toute app de duplication doit faire), Android masque les apps qu'il juge sensibles, et Google Maps peut figurer dans cette liste. La carte d'Android Auto reste alors noire jusqu'à l'arrêt de la duplication, et il en va de même avec d'autres apps de duplication ou de cartographie. Pour corriger cela, activez **Paramètres → Options pour les développeurs → Désactiver les protections lors du partage d'écran**. Si les Options pour les développeurs n'apparaissent pas, recherchez **Numéro de build** dans les Paramètres et touchez-le 7 fois. Android cesse alors aussi de masquer les notifications contenant des codes à usage unique pendant le partage d'écran ; si cela compte pour vous, laissez l'option désactivée. Une fois l'option activée, arrêtez la duplication et relancez-la : le réglage ne s'applique qu'au démarrage de la duplication.
 
 #### La barre de navigation Android Auto reste affichée
 

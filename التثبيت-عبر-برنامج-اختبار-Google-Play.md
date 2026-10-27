@@ -6,7 +6,7 @@
 
 *🌐 [النسخة الإلكترونية من هذا الدليل](https://screenonauto.lzn.idv.tw/docs/ar/join-the-beta-test/)*
 
-ثبِّت ScreenOnAuto عبر قائمة مختبري Google Play — **إلزامي على Android 14 وأحدث**.
+ثبِّت ScreenOnAuto عبر قائمة مختبري Google Play — **الطريقة الموصى بها على أي إصدار من Android**، والوحيدة على Android 14 وأحدث دون محوّل AAWireless.
 
 </div>
 
@@ -60,7 +60,7 @@
 
 ## ملاحظات
 
-- على **Android 13 وأقدم**، الانضمام إلى الاختبار اختياري — يمكنك تثبيت ملف APK يدويًا بدلًا من ذلك (راجع [README](https://github.com/slzn/ScreenOnAuto-releases/blob/main/.github/README.ar.md#التثبيت)).
+- **Google Play هو الطريقة الموصى بها.** وهناك طرق أخرى قد تعمل أيضًا: التثبيت اليدوي عبر KingInstaller على Android 13 وأقدم، أو تثبيت ملف APK مباشرة باستخدام محوّل AAWireless (راجع [README](https://github.com/slzn/ScreenOnAuto-releases/blob/main/.github/README.ar.md#التثبيت)).
 - نسخة Play المثبَّتة وملف APK اليدوي يستخدمان **شهادتَي توقيع مختلفتين**، فلا
   يمكن لأحدهما تحديث الآخر على الجهاز نفسه. للتبديل بين القناتين احذف
   المثبَّت أولًا.

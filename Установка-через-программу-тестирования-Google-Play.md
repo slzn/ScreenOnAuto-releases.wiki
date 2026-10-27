@@ -4,7 +4,7 @@
 
 *🌐 [Веб-версия этого руководства](https://screenonauto.lzn.idv.tw/docs/ru/join-the-beta-test/)*
 
-Установка ScreenOnAuto через список бета-тестировщиков Google Play — **обязательна на Android 14 и новее**.
+Установка ScreenOnAuto через список бета-тестировщиков Google Play — **рекомендуемый способ на любой версии Android**, а на Android 14 и новее без адаптера AAWireless — единственный.
 
 > [!NOTE]
 > Так устанавливается **полное официальное приложение ScreenOnAuto**. Список
@@ -47,7 +47,7 @@
 
 ## Примечания
 
-- На **Android 13 и старше** участие в бета-тестировании необязательно — вместо этого можно установить APK вручную (см. [README](https://github.com/slzn/ScreenOnAuto-releases/blob/main/.github/README.ru.md#установка)).
+- **Рекомендуемый способ — Google Play.** Другие способы, которые тоже могут сработать: установка через KingInstaller на Android 13 и ниже или прямая установка APK с адаптером AAWireless (см. [README](https://github.com/slzn/ScreenOnAuto-releases/blob/main/.github/README.ru.md#установка)).
 - Сборка из Play и APK, установленный вручную, подписаны **разными сертификатами**, поэтому
   на одном устройстве они не могут обновлять друг друга. Чтобы сменить канал, сначала
   удалите установленную версию.

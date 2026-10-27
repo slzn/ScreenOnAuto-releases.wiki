@@ -4,7 +4,7 @@
 
 *🌐 [Versi web panduan ini](https://screenonauto.lzn.idv.tw/docs/id/join-the-beta-test/)*
 
-Instal ScreenOnAuto melalui daftar penguji beta Google Play — **wajib di Android 14 ke atas**.
+Instal ScreenOnAuto melalui daftar penguji beta Google Play — **cara yang disarankan di semua versi Android**, dan satu-satunya cara di Android 14 ke atas tanpa dongle AAWireless.
 
 > [!NOTE]
 > Cara ini menginstal **aplikasi ScreenOnAuto resmi yang lengkap**. Daftar penguji
@@ -47,7 +47,7 @@ Setelah terinstal, lanjutkan dengan langkah 4 di atas.
 
 ## Catatan
 
-- Di **Android 13 ke bawah**, bergabung dengan beta bersifat opsional — Anda bisa memasang APK secara manual (lihat [README](https://github.com/slzn/ScreenOnAuto-releases/blob/main/.github/README.id.md#instalasi)).
+- **Google Play adalah cara yang disarankan.** Cara lain yang mungkin juga berhasil: memasang manual dengan KingInstaller di Android 13 ke bawah, atau menginstal APK langsung dengan dongle AAWireless (lihat [README](https://github.com/slzn/ScreenOnAuto-releases/blob/main/.github/README.id.md#instalasi)).
 - Build yang diinstal dari Play dan APK yang dipasang manual memakai **sertifikat penandatanganan
   yang berbeda**, sehingga tidak bisa saling memperbarui di perangkat yang sama. Untuk berpindah
   saluran, copot dulu yang sudah terpasang.

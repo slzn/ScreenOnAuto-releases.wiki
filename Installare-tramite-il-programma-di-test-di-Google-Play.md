@@ -4,7 +4,7 @@
 
 *🌐 [Versione web di questa guida](https://screenonauto.lzn.idv.tw/docs/it/join-the-beta-test/)*
 
-Installa ScreenOnAuto tramite la lista di tester beta di Google Play — **obbligatorio su Android 14 e successivi**.
+Installa ScreenOnAuto tramite la lista di tester beta di Google Play — **il metodo consigliato su qualsiasi versione di Android**, e l'unico su Android 14 e successivi senza un dongle AAWireless.
 
 > [!NOTE]
 > In questo modo installi l'**app ScreenOnAuto completa e ufficiale**. La lista di
@@ -47,7 +47,7 @@ Una volta installata l'app, prosegui dal passo 4 qui sopra.
 
 ## Note
 
-- Su **Android 13 e precedenti**, partecipare alla beta è facoltativo — puoi anche installare l'APK in sideload (vedi il [README](https://github.com/slzn/ScreenOnAuto-releases/blob/main/.github/README.it.md#installazione)).
+- **Google Play è il metodo consigliato.** Altri metodi che possono funzionare: installare l'APK con KingInstaller su Android 13 e precedenti, oppure installarlo direttamente con un dongle AAWireless (vedi il [README](https://github.com/slzn/ScreenOnAuto-releases/blob/main/.github/README.it.md#installazione)).
 - Una build installata da Play e un APK in sideload usano **certificati di firma
   diversi**, quindi non possono aggiornarsi a vicenda sullo stesso dispositivo. Per
   cambiare canale, disinstalla prima quella esistente.

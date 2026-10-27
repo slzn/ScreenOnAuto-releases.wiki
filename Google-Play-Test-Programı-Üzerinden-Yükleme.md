@@ -4,7 +4,7 @@
 
 *🌐 [Bu kılavuzun web sürümü](https://screenonauto.lzn.idv.tw/docs/tr/join-the-beta-test/)*
 
-ScreenOnAuto'yu Google Play beta test kullanıcısı listesi üzerinden yükleyin — **Android 14 ve üzerinde zorunludur**.
+ScreenOnAuto'yu Google Play beta test kullanıcısı listesi üzerinden yükleyin — **tüm Android sürümlerinde önerilen yöntemdir** ve Android 14 ve üzerinde, AAWireless adaptörü olmadan tek yöntemdir.
 
 > [!NOTE]
 > Bu şekilde **eksiksiz, resmî ScreenOnAuto uygulamasını** yüklersiniz. Google'ın
@@ -47,7 +47,7 @@ Yükleme bittikten sonra yukarıdaki 4. adımla devam edin.
 
 ## Notlar
 
-- **Android 13 ve altında** betaya katılmak isteğe bağlıdır — bunun yerine APK'yı elle de yükleyebilirsiniz (bkz. [README](https://github.com/slzn/ScreenOnAuto-releases/blob/main/.github/README.tr.md#kurulum)).
+- **Önerilen yöntem Google Play'dir.** İşe yarayabilecek diğer yollar: Android 13 ve altında KingInstaller ile elle yükleme veya bir AAWireless adaptörüyle APK'yı doğrudan kurma (bkz. [README](https://github.com/slzn/ScreenOnAuto-releases/blob/main/.github/README.tr.md#kurulum)).
 - Play üzerinden yüklenen sürüm ile elle yüklenen APK **farklı imza sertifikaları**
   kullanır; aynı cihazda birbirini güncelleyemezler. Kanal değiştirmek için önce
   mevcut olanı kaldırın.

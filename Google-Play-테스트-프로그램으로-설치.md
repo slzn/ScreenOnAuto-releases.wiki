@@ -4,7 +4,7 @@
 
 *🌐 [이 안내서의 웹 버전](https://screenonauto.lzn.idv.tw/docs/ko/join-the-beta-test/)*
 
-Google Play 베타 테스터 목록을 통해 ScreenOnAuto를 설치합니다 — **Android 14 이상에서는 필수입니다**.
+Google Play 베타 테스터 목록을 통해 ScreenOnAuto를 설치합니다 — **모든 Android 버전에서 권장하는 방법**이며, Android 14 이상에서 AAWireless 동글이 없다면 유일한 방법입니다.
 
 > [!NOTE]
 > 이렇게 설치되는 것은 **완전한 정식 ScreenOnAuto 앱**입니다. Google의 베타 테스터
@@ -46,6 +46,6 @@ Google Play 베타 테스터 목록을 통해 ScreenOnAuto를 설치합니다 �
 
 ## 참고 사항
 
-- **Android 13 이하**에서는 베타 참여가 선택 사항입니다 — 대신 APK를 사이드로드할 수 있습니다([README](https://github.com/slzn/ScreenOnAuto-releases#installation) 참고).
+- **Google Play 설치를 권장합니다.** 그 밖에 쓸 수 있는 방법: Android 13 이하에서 KingInstaller로 사이드로드하거나, AAWireless 동글이 있으면 APK를 직접 설치할 수 있습니다([README](https://github.com/slzn/ScreenOnAuto-releases#installation) 참고).
 - Play로 설치한 빌드와 사이드로드한 APK는 **서명 인증서가 다르기 때문에** 같은 기기에서
   서로 업데이트할 수 없습니다. 채널을 바꾸려면 기존에 설치된 쪽을 먼저 제거하세요.

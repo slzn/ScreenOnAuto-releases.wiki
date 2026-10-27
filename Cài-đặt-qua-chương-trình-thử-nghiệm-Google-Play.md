@@ -4,7 +4,7 @@
 
 *🌐 [Phiên bản web của hướng dẫn này](https://screenonauto.lzn.idv.tw/docs/vi/join-the-beta-test/)*
 
-Cài ScreenOnAuto qua danh sách người thử nghiệm của Google Play — **bắt buộc trên Android 14 trở lên**.
+Cài ScreenOnAuto qua danh sách người thử nghiệm của Google Play — **cách được khuyên dùng trên mọi phiên bản Android**, và là cách duy nhất trên Android 14 trở lên nếu không có bộ chuyển AAWireless.
 
 > [!NOTE]
 > Cách này cài **ứng dụng ScreenOnAuto chính thức, đầy đủ**. Danh sách người thử nghiệm
@@ -47,7 +47,7 @@ Cài xong rồi thì tiếp tục từ bước 4 ở trên.
 
 ## Ghi chú
 
-- Trên **Android 13 trở xuống**, tham gia chương trình thử nghiệm là không bắt buộc — bạn có thể cài tệp APK thay thế (xem [README](https://github.com/slzn/ScreenOnAuto-releases/blob/main/.github/README.vi.md#cài-đặt)).
+- **Google Play là cách được khuyên dùng.** Các cách khác cũng có thể dùng được: cài bằng KingInstaller trên Android 13 trở xuống, hoặc cài APK trực tiếp khi có bộ chuyển AAWireless (xem [README](https://github.com/slzn/ScreenOnAuto-releases/blob/main/.github/README.vi.md#cài-đặt)).
 - Bản cài từ Play và tệp APK cài thủ công dùng **chứng chỉ ký khác nhau**, nên
   không thể cập nhật lẫn nhau trên cùng một thiết bị. Muốn đổi kênh, hãy gỡ cài đặt
   bản hiện có trước.

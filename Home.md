@@ -16,6 +16,7 @@
 - [Cài đặt qua chương trình thử nghiệm Google Play](Cài-đặt-qua-chương-trình-thử-nghiệm-Google-Play) — Cài qua kênh thử nghiệm nội bộ của Cửa hàng Play (khuyên dùng trên mọi phiên bản Android); đăng ký mỗi nửa giờ và các bước thực hiện.
 - [Instal melalui Program Pengujian Google Play](Instal-melalui-Program-Pengujian-Google-Play) — Instal lewat jalur pengujian internal Play Store (disarankan di semua versi Android); pendaftaran setiap setengah jam dan langkah-langkahnya.
 - [Google Play テストプログラムでインストール](Google-Play-テストプログラムでインストール) — Play ストアの内部テストトラックからインストール（Android のバージョンを問わずおすすめ）。30 分ごとの登録と手順。
+- [ติดตั้งผ่านโปรแกรมทดสอบของ Google Play](ติดตั้งผ่านโปรแกรมทดสอบของ-Google-Play) — ติดตั้งผ่านช่องทางทดสอบภายในของ Play Store (แนะนำสำหรับ Android ทุกเวอร์ชัน) การลงชื่อทุกครึ่งชั่วโมงและขั้นตอน
 - [How to Use](How-to-Use) — Starting the mirror once the phone is connected: the two mirror entries and their differences, the start-up flow step by step, and troubleshooting.
 - [如何使用](如何使用) — 手機連上車機後如何啟動鏡像：兩個鏡像入口與差異、逐步啟動流程，以及疑難排解。
 - [Como Usar](Como-Usar) — Como iniciar o espelhamento com o celular conectado: as duas entradas e suas diferenças, o fluxo de início passo a passo e a solução de problemas.
@@ -30,6 +31,7 @@
 - [Cách sử dụng](Cách-sử-dụng) — Bắt đầu phản chiếu khi điện thoại đã kết nối: hai mục phản chiếu và sự khác nhau, quy trình khởi động từng bước và cách khắc phục sự cố.
 - [Cara Menggunakan](Cara-Menggunakan) — Memulai pencerminan setelah ponsel tersambung: dua entri pencerminan dan perbedaannya, alur memulai langkah demi langkah, serta pemecahan masalah.
 - [使い方](使い方) — スマホ接続後にミラーリングを始める方法：2 つのミラーリング項目とその違い、開始の流れ、トラブルシューティング。
+- [วิธีใช้](วิธีใช้) — เริ่มสะท้อนหน้าจอเมื่อเชื่อมต่อโทรศัพท์แล้ว: รายการสะท้อนหน้าจอสองรายการและความแตกต่าง ขั้นตอนการเริ่มทีละขั้น และการแก้ปัญหา
 - [Grant Mirror Permission via ADB](Grant-Mirror-Permission-via-ADB) — Pre-grant screen capture permission so the dialog does not appear each time you start mirroring.
 - [使用 ADB 授予鏡像權限](使用-ADB-授予鏡像權限) — 透過 ADB 預先授予螢幕擷取權限，讓鏡像啟動時不再顯示對話框。
 - [Conceder Permissão de Espelhamento via ADB](Conceder-Permissão-de-Espelhamento-via-ADB) — Conceda a permissão de captura de tela via ADB para o diálogo não aparecer a cada início.
@@ -44,6 +46,7 @@
 - [Cấp quyền phản chiếu qua ADB](Cấp-quyền-phản-chiếu-qua-ADB) — Cấp trước quyền ghi màn hình để hộp thoại không xuất hiện mỗi khi bắt đầu phản chiếu.
 - [Berikan Izin Pencerminan melalui ADB](Berikan-Izin-Pencerminan-melalui-ADB) — Berikan izin perekaman layar lebih dulu agar dialog tidak muncul setiap kali pencerminan dimulai.
 - [ADB でミラーリング権限を付与](ADB-でミラーリング権限を付与) — 画面キャプチャの権限を事前に付与し、ミラーリングを始めるたびにダイアログが出ないようにします。
+- [ให้สิทธิ์สะท้อนหน้าจอผ่าน ADB](ให้สิทธิ์สะท้อนหน้าจอผ่าน-ADB) — ให้สิทธิ์บันทึกหน้าจอล่วงหน้า เพื่อไม่ให้กล่องโต้ตอบปรากฏทุกครั้งที่เริ่มสะท้อนหน้าจอ
 - [Control Mirroring from Another App](Control-Mirroring-from-Another-App) — Start, stop or toggle the mirror with an intent, from an automation app, a shortcut or ADB.
 - [從其他應用程式控制鏡像](從其他應用程式控制鏡像) — 以 Intent 啟動、停止或切換鏡像 —— 可來自自動化應用程式、捷徑或 ADB。
 - [Controlar o Espelhamento a partir de Outro App](Controlar-o-Espelhamento-a-partir-de-Outro-App) — Inicie, pare ou alterne o espelhamento com um intent, de um app de automação, um atalho ou ADB.
@@ -58,3 +61,4 @@
 - [Điều khiển phản chiếu từ ứng dụng khác](Điều-khiển-phản-chiếu-từ-ứng-dụng-khác) — Bắt đầu, dừng hoặc bật/tắt phản chiếu bằng một intent, từ ứng dụng tự động hóa, lối tắt hoặc ADB.
 - [Kontrol Pencerminan dari Aplikasi Lain](Kontrol-Pencerminan-dari-Aplikasi-Lain) — Mulai, hentikan, atau alihkan pencerminan dengan intent, dari aplikasi otomatisasi, pintasan, atau ADB.
 - [他のアプリからミラーリングを操作](他のアプリからミラーリングを操作) — インテントでミラーリングを開始・停止・切り替え。自動化アプリ、ショートカット、ADB から使えます。
+- [ควบคุมการสะท้อนหน้าจอจากแอปอื่น](ควบคุมการสะท้อนหน้าจอจากแอปอื่น) — เริ่ม หยุด หรือสลับการสะท้อนหน้าจอด้วย intent จากแอปทำงานอัตโนมัติ ทางลัด หรือ ADB

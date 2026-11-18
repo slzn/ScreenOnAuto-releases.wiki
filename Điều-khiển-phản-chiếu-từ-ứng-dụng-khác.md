@@ -1,6 +1,6 @@
 # Điều khiển phản chiếu từ ứng dụng khác
 
-*Ngôn ngữ khác: [English](Control-Mirroring-from-Another-App) | [繁體中文](從其他應用程式控制鏡像) | [Português (Brasil)](Controlar-o-Espelhamento-a-partir-de-Outro-App) | [Español](Controlar-la-Duplicación-desde-Otra-App) | [Deutsch](Spiegelung-aus-einer-anderen-App-steuern) | [Français](Contrôler-la-duplication-depuis-une-autre-application) | [Italiano](Controllare-il-mirroring-da-altre-app) | [Türkçe](Yansıtmayı-Başka-Bir-Uygulamadan-Kontrol-Etme) | [العربية](التحكم-في-النسخ-المطابق-من-تطبيق-آخر) | [한국어](다른-앱에서-미러링-제어) | [Русский](Управление-дублированием-из-другого-приложения) | [Bahasa Indonesia](Kontrol-Pencerminan-dari-Aplikasi-Lain) | [日本語](他のアプリからミラーリングを操作)*
+*Ngôn ngữ khác: [English](Control-Mirroring-from-Another-App) | [繁體中文](從其他應用程式控制鏡像) | [Português (Brasil)](Controlar-o-Espelhamento-a-partir-de-Outro-App) | [Español](Controlar-la-Duplicación-desde-Otra-App) | [Deutsch](Spiegelung-aus-einer-anderen-App-steuern) | [Français](Contrôler-la-duplication-depuis-une-autre-application) | [Italiano](Controllare-il-mirroring-da-altre-app) | [Türkçe](Yansıtmayı-Başka-Bir-Uygulamadan-Kontrol-Etme) | [العربية](التحكم-في-النسخ-المطابق-من-تطبيق-آخر) | [한국어](다른-앱에서-미러링-제어) | [Русский](Управление-дублированием-из-другого-приложения) | [Bahasa Indonesia](Kontrol-Pencerminan-dari-Aplikasi-Lain) | [日本語](他のアプリからミラーリングを操作) | [ไทย](ควบคุมการสะท้อนหน้าจอจากแอปอื่น)*
 
 *🌐 [Phiên bản web của hướng dẫn này](https://screenonauto.lzn.idv.tw/docs/vi/control-mirroring-from-another-app/)*
 

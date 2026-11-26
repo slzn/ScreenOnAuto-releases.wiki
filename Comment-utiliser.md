@@ -110,8 +110,7 @@ le téléphone, ou lancez-la avec **Démarrer la duplication** dans l'app.
 #### Bandes noires autour de l'image
 
 Le téléphone et l'écran de la voiture ont des formats différents. Utilisez le bouton
-[**Verrouiller l'orientation**](https://screenonauto.lzn.idv.tw/docs/fr/settings/#map_action_force_landscape) sur l'écran de duplication (ou [**Verrouiller automatiquement
-l'orientation**](https://screenonauto.lzn.idv.tw/docs/fr/settings/#force_landscape) dans les réglages). Pour remplir exactement la zone utile de la voiture,
+[**Verrouiller l'orientation**](https://screenonauto.lzn.idv.tw/docs/fr/settings/#map_action_force_landscape) sur l'écran de duplication (ou [**Verrouiller l'orientation à la connexion**](https://screenonauto.lzn.idv.tw/docs/fr/settings/#force_landscape) dans les réglages). Pour remplir exactement la zone utile de la voiture,
 activez [**Adapter l'écran du téléphone à celui de la voiture**](https://screenonauto.lzn.idv.tw/docs/fr/settings/#root_display_override) dans les Fonctions
 privilégiées (Shizuku ou root). [**Ajuster la largeur de la duplication, Ajuster la hauteur de la duplication**](https://screenonauto.lzn.idv.tw/docs/fr/settings/#vd_gap) peuvent aussi agrandir l'image par-dessus les bandes, au prix d'un peu de bord rogné ; le Guide des réglages l'explique avec des schémas.
 

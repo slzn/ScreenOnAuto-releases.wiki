@@ -4,7 +4,7 @@
 
 *🌐 [Versi web panduan ini](https://screenonauto.lzn.idv.tw/docs/id/control-mirroring-from-another-app/)*
 
-Sejak **v1.8.4**, ScreenOnAuto menerima tiga intent yang memulai, menghentikan, atau
+ScreenOnAuto menerima tiga intent yang memulai, menghentikan, atau
 mengalihkan pencerminan. Apa pun yang bisa mengirim intent — aplikasi otomatisasi, pintasan di
 layar utama, skrip lewat ADB, aplikasi buatan Anda sendiri — bisa mengendalikan pencerminan
 dengannya, sehingga pencerminan bisa menyala bersama rutinitas berkendara Anda yang lain alih-alih

@@ -4,7 +4,7 @@
 
 *🌐 [Bu kılavuzun web sürümü](https://screenonauto.lzn.idv.tw/docs/tr/control-mirroring-from-another-app/)*
 
-**v1.8.4** sürümünden itibaren ScreenOnAuto, yansıtmayı başlatan, durduran veya açıp kapatan
+ScreenOnAuto, yansıtmayı başlatan, durduran veya açıp kapatan
 üç intent kabul ediyor. Intent gönderebilen her şey — bir otomasyon uygulaması, ana ekran
 kısayolu, ADB üzerinden bir betik, kendi yazdığınız bir uygulama — yansıtmayı bunlarla
 sürebilir; böylece yansıtma elle değil, sürüş düzeninizin geri kalanıyla birlikte devreye

@@ -84,6 +84,8 @@ gösterir.
 Pencerenin her seferinde çıkmasından sıkıldınız mı? İzni ADB ile bir kez önceden
 verebilirsiniz — bkz. [ADB ile Yansıtma İzni Verme](ADB-ile-Yansıtma-İzni-Verme). Buna ek olarak [**Yansıtmayı arka planda başlat**](https://screenonauto.lzn.idv.tw/docs/tr/settings/#silent_car_start) seçeneğini açarsanız ScreenOnAuto'nun ayarlar ekranı da telefonda açılmaz: araçta girişe dokunursunuz, telefonda hiçbir şey görünmez ve yansıtma başlar.
 
+Shizuku veya root varsa [**Yansıtma başlarken sorma**](https://screenonauto.lzn.idv.tw/docs/tr/settings/#root_skip_consent) seçeneği aynı işi bilgisayar olmadan yapar.
+
 ## Yansıtmayı durdurma
 
 Şunlardan herhangi biri işe yarar:

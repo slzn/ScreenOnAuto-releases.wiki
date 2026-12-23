@@ -83,6 +83,8 @@ Jika Anda lebih suka membiarkan **Mulai pencerminan otomatis** nonaktif:
 Bosan dialog muncul setiap kali? Anda bisa memberikan izin itu sekali saja lewat ADB — lihat
 [Berikan Izin Pencerminan melalui ADB](Berikan-Izin-Pencerminan-melalui-ADB). Aktifkan juga [**Mulai pencerminan di latar belakang**](https://screenonauto.lzn.idv.tw/docs/id/settings/#silent_car_start), maka layar pengaturan ScreenOnAuto juga tidak muncul di ponsel: Anda mengetuk entri di mobil, tidak ada yang muncul di ponsel, dan pencerminan langsung dimulai.
 
+Dengan Shizuku atau root, sakelar [**Jangan tanya saat memulai pencerminan**](https://screenonauto.lzn.idv.tw/docs/id/settings/#root_skip_consent) melakukan hal yang sama tanpa komputer.
+
 ## Menghentikan pencerminan
 
 Salah satu cara berikut bisa dipakai:

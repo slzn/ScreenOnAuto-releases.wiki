@@ -83,6 +83,8 @@ ADB — see [Grant Mirror Permission via ADB](Grant-Mirror-Permission-via-ADB). 
 [**Start mirroring in the background**](https://screenonauto.lzn.idv.tw/docs/en/settings/#silent_car_start) and the ScreenOnAuto settings screen doesn't come up on
 the phone either: tap the entry on the car, nothing appears on the phone, and mirroring starts.
 
+With Shizuku or root, the [**Don't ask when mirroring starts**](https://screenonauto.lzn.idv.tw/docs/en/settings/#root_skip_consent) switch does the same without a computer.
+
 ## Stop mirroring
 
 Any of these works:

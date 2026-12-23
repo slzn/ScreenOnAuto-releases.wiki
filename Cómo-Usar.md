@@ -84,6 +84,8 @@ Si prefieres mantener **Inicio automático** desactivado:
 ¿Cansado de que el diálogo aparezca cada vez? Puedes conceder el permiso una sola vez
 vía ADB — consulta [Conceder Permiso de Duplicación por ADB](Conceder-Permiso-de-Duplicación-por-ADB). Si además activas [**Iniciar la duplicación en segundo plano**](https://screenonauto.lzn.idv.tw/docs/es/settings/#silent_car_start), la pantalla de ajustes de ScreenOnAuto tampoco aparece en el teléfono: tocas la entrada en el coche, no aparece nada en el teléfono y la duplicación empieza.
 
+Con Shizuku o root, el interruptor [**No preguntar al iniciar la duplicación**](https://screenonauto.lzn.idv.tw/docs/es/settings/#root_skip_consent) hace lo mismo sin ordenador.
+
 ## Detener la duplicación
 
 Cualquiera de estas opciones funciona:

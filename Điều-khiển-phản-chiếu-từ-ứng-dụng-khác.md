@@ -58,6 +58,7 @@ tiếp tục khi màn hình xe sẵn sàng.
 > Android vẫn xin quyền ghi màn hình khi bắt đầu phản chiếu. Để thực sự
 > rảnh tay, hãy cấp trước quyền này một lần qua ADB — xem
 > [Cấp quyền phản chiếu qua ADB](Cấp-quyền-phản-chiếu-qua-ADB).
+> Nếu có Shizuku hoặc root, công tắc [**Không hỏi khi bắt đầu phản chiếu**](https://screenonauto.lzn.idv.tw/docs/vi/settings/#root_skip_consent) có tác dụng tương tự mà không cần máy tính.
 
 ## Gửi broadcast
 

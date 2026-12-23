@@ -84,6 +84,8 @@ Se preferir manter o **Início automático** desativado:
 Cansado do diálogo aparecer toda vez? Você pode conceder a permissão uma única vez via
 ADB — veja [Conceder Permissão de Espelhamento via ADB](Conceder-Permissão-de-Espelhamento-via-ADB). Ative também [**Iniciar o espelhamento em segundo plano**](https://screenonauto.lzn.idv.tw/docs/pt-BR/settings/#silent_car_start) e a tela de configurações do ScreenOnAuto também não aparece no celular: você toca na entrada no carro, nada aparece no celular e o espelhamento começa.
 
+Com Shizuku ou root, a opção [**Não perguntar ao iniciar o espelhamento**](https://screenonauto.lzn.idv.tw/docs/pt-BR/settings/#root_skip_consent) faz o mesmo sem computador.
+
 ## Parar o espelhamento
 
 Qualquer uma destas opções funciona:

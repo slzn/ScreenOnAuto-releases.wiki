@@ -84,6 +84,8 @@ Se preferisci tenere l'**avvio automatico** disattivato:
 Stanco della finestra a ogni avvio? Puoi pre-concedere l'autorizzazione una volta via
 ADB — vedi [Concedere il permesso di mirroring via ADB](Concedere-il-permesso-di-mirroring-via-ADB). Attivando anche [**Avvia il mirroring in background**](https://screenonauto.lzn.idv.tw/docs/it/settings/#silent_car_start), nemmeno la schermata delle impostazioni di ScreenOnAuto compare sul telefono: tocchi la voce in auto, sul telefono non appare nulla e il mirroring parte.
 
+Con Shizuku o root, l'opzione [**Non chiedere all'avvio del mirroring**](https://screenonauto.lzn.idv.tw/docs/it/settings/#root_skip_consent) fa la stessa cosa senza computer.
+
 ## Interrompere il mirroring
 
 Uno qualsiasi di questi metodi:

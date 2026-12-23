@@ -58,6 +58,7 @@ a tela do carro estiver disponível.
 > O Android continua pedindo a permissão de captura de tela quando o espelhamento começa.
 > Para deixar isso realmente sem as mãos, conceda a permissão previamente uma vez via ADB —
 > veja [Conceder Permissão de Espelhamento via ADB](Conceder-Permissão-de-Espelhamento-via-ADB).
+> Com Shizuku ou root, a opção [**Não perguntar ao iniciar o espelhamento**](https://screenonauto.lzn.idv.tw/docs/pt-BR/settings/#root_skip_consent) faz o mesmo sem computador.
 
 ## Enviando um broadcast
 

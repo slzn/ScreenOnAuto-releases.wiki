@@ -11,6 +11,8 @@
 
 وهذا الإذن أيضًا شرط لازم لميزة **نسخ هذا التطبيق فقط** (Android 15+)، إذ لا تعمل بدونه.
 
+مع Shizuku أو صلاحيات الجذر، يؤدي خيار [**عدم السؤال عند بدء النسخ المطابق**](https://screenonauto.lzn.idv.tw/docs/ar/settings/#root_skip_consent) الغرض نفسه دون حاسوب.
+
 ## المتطلبات المسبقة
 
 - [ADB (Android Debug Bridge)](https://developer.android.com/tools/releases/platform-tools) مثبَّت على حاسوبك

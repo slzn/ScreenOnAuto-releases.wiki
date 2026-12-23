@@ -58,6 +58,7 @@ olmaz kendiliğinden devralır.
 > Yansıtma başlarken Android ekran kaydı iznini istemeye devam eder. Bunu gerçekten elle
 > uğraşmadan çalıştırmak için izni ADB ile bir kez önceden verin — bkz.
 > [ADB ile Yansıtma İzni Verme](ADB-ile-Yansıtma-İzni-Verme).
+> Shizuku veya root varsa [**Yansıtma başlarken sorma**](https://screenonauto.lzn.idv.tw/docs/tr/settings/#root_skip_consent) seçeneği aynı işi bilgisayar olmadan yapar.
 
 ## Yayın gönderme
 

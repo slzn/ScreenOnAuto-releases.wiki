@@ -81,6 +81,8 @@ Nếu bạn muốn để **Tự động bắt đầu phản chiếu** ở trạn
 Không muốn hộp thoại hiện ra mỗi lần? Bạn có thể cấp trước quyền này một lần qua
 ADB — xem [Cấp quyền phản chiếu qua ADB](Cấp-quyền-phản-chiếu-qua-ADB). Bật thêm [**Bắt đầu phản chiếu ở chế độ nền**](https://screenonauto.lzn.idv.tw/docs/vi/settings/#silent_car_start) thì màn hình cài đặt của ScreenOnAuto cũng không hiện lên trên điện thoại: bạn nhấn vào mục trên xe, điện thoại không hiện gì cả và phản chiếu bắt đầu.
 
+Nếu có Shizuku hoặc root, công tắc [**Không hỏi khi bắt đầu phản chiếu**](https://screenonauto.lzn.idv.tw/docs/vi/settings/#root_skip_consent) có tác dụng tương tự mà không cần máy tính.
+
 ## Dừng phản chiếu
 
 Có thể dùng bất kỳ cách nào sau:

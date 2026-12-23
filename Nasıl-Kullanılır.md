@@ -112,6 +112,8 @@ kilitle**](https://screenonauto.lzn.idv.tw/docs/tr/settings/#map_action_force_la
 kullanın. Aracın kullanılabilir alanını tam olarak doldurmak için Ayrıcalıklı
 özellikler'deki [**Telefon ekranını araca uydur**](https://screenonauto.lzn.idv.tw/docs/tr/settings/#root_display_override) seçeneğini açın (Shizuku veya root). [**Yansıtma genişliğini ayarla, Yansıtma yüksekliğini ayarla**](https://screenonauto.lzn.idv.tw/docs/tr/settings/#vd_gap) ile görüntüyü şeritlerin üzerine büyütebilirsiniz, ancak kenardan biraz kesilir; Ayarlar Rehberi sayfası bunu şemalarla gösterir.
 
+Şeritler görüntüyü kırptıktan sonra ortaya çıktıysa [**Yansıtmayı kırp**](https://screenonauto.lzn.idv.tw/docs/tr/settings/#mirror_crop) sayfasını açıp **Kırpmayı araç ekranının biçiminde tut** seçeneğini, Shizuku veya root varsa **Araç ekranını doldur** seçeneğini açın.
+
 #### Düzen değiştikten sonra görüntü gerilmiş veya bozulmuş görünüyor
 
 Bu, bölünmüş görünümde görünür alan büyüyüp küçüldüğünde olur. Telefonu döndürüp
